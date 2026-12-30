@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>LeafClick 翻頁器 · Maker Studio</title>
+<meta name="description" content="自由搭配外殼、鍵帽與機械軸，轉動 LeafClick 雙鍵翻頁器，試按翻頁及分享喜愛的設計。">
+</head>
+<body>
+<header><div class="bar">
+<div class="logo"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><g fill="#fa622f"><path d="M16.3 1.9a3.6 3.6 0 0 1 3.4 0L33 9.45 25.9 13.5 18 9l-7.9 4.5L3 9.45Z"/><path d="m2 11.5 7 4v8.4l7.85 4.5v6L3.7 27A3.6 3.6 0 0 1 2 24Z"/><path d="m34 11.5-7 4v8.4l-7.85 4.5v6L32.3 27a3.6 3.6 0 0 0 1.7-3Z"/><path d="m11.2 16.7 6.8-3.9 6.8 3.9v5.8L18 26.4l-6.8-3.9Z"/></g></svg>Maker Studio</div>
+<nav><button id="library" aria-label="我的收藏"><i data-i="Heart"></i><span>我的收藏</span><b id="count" hidden></b></button>
+<button class="strong" id="share"><i data-i="Share2"></i>分享設計</button></nav>
+</div></header>
+<main>
+<div class="workspace">
+<section class="stage" aria-label="翻頁器互動模型">
+<div id="viewer" aria-label="拖曳旋轉模型，點按左右鍵帽或使用鍵盤左右鍵試翻頁" tabindex="0"><canvas></canvas><svg id="fallback" xmlns="http://www.w3.org/2000/svg" hidden></svg></div>
+<div class="tools">
+<div class="views" role="group" aria-label="視角"><button data-view="angle" aria-pressed="true"><i data-i="Box"></i>立體</button><button data-view="top">俯視</button><button data-view="side">側視</button></div>
+<div class="floating"><button class="tool" id="recenter" aria-label="重設視角" title="重設視角"><i data-i="RotateCcw"></i></button><button class="tool" id="expand" aria-label="放大預覽" title="放大預覽"><i data-i="Maximize"></i></button></div>
+</div>
+<div class="stageFoot">
+<span class="hint"><i data-i="Orbit"></i><span id="tips">拖曳旋轉 · 點按鍵帽試翻頁</span></span>
+<div id="tester" role="group" aria-label="試翻頁">
+<button data-press="left" aria-label="上一頁" title="上一頁"><i data-i="ChevronLeft"></i></button>
+<button id="book" title="查看試讀頁" aria-label="開啟試讀頁"><i data-i="BookOpen"></i><span aria-live="polite" id="page">06</span><span class="total">/ 12</span></button>
+<button data-press="right" aria-label="下一頁" title="下一頁"><i data-i="ChevronRight"></i></button>
+</div></div>
+<aside id="sample" hidden><button id="closeBook" aria-label="收起試讀頁"><i data-i="X"></i></button><small>海邊散步</small><p id="line"></p></aside>
+</section></div>
+<section class="config" aria-label="設計選項">
+<div class="title"><div><h1>LeafClick</h1><div class="subtitle">雙鍵藍牙翻頁器</div></div>
+<button class="heart" id="favorite" aria-label="加入收藏" title="加入收藏"><i data-i="Heart"></i></button></div>
+<section class="group colors"><div class="row"><h2>配色</h2><span id="colorLabel"></span></div>
+<div class="segments" id="parts" role="group" aria-label="配色部位"></div>
+<div id="palette" role="group" aria-label="顏色"></div></section>
+<section class="group"><div class="row"><h2>外殼材質</h2><button class="help" data-help="finish" aria-label="外殼材質說明"><i data-i="CircleHelp"></i></button></div>
+<div class="options three" role="group" aria-label="外殼材質" id="finish"></div></section>
+<section class="group"><div class="row"><h2>軸體高度</h2><button class="help" data-help="height" aria-label="軸體高度說明"><i data-i="CircleHelp"></i></button></div>
+<div class="options" role="group" aria-label="軸體高度" id="height"></div></section>
+<section class="group"><div class="row"><h2>軸體手感</h2><button class="help" data-help="switch" aria-label="軸體說明"><i data-i="CircleHelp"></i></button>
+<button class="audio" id="sound" aria-pressed="true"><i data-i="Volume2"></i>模擬音效</button></div>
+<div class="options" id="switch" role="group" aria-label="軸體手感"></div></section>
+<div class="under"><span id="spec"></span><button id="reset" class="text"><i data-i="RotateCcw"></i>重設設計</button></div></section>
+<section class="ideas"><div class="row"><h2>靈感配色</h2><button class="text" id="shuffle"><i data-i="Shuffle"></i>隨機配色</button></div><div id="presets"></div></section>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="modalInner"><div class="row"><h2 id="modalTitle"></h2><button id="close" aria-label="關閉"><i data-i="X"></i></button></div><div id="content"></div></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script>/* APP */</script>
+</body></html>
