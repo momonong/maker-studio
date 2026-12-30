@@ -1,0 +1,333 @@
+{
+  "load_s": 4.722,
+  "rows": [
+    {
+      "kind": "enclosure",
+      "model": {
+        "version": 1,
+        "unit": "mm",
+        "kind": "enclosure",
+        "features": [
+          {
+            "op": "cut",
+            "shape": "cylinder",
+            "at": [
+              0,
+              0,
+              -1
+            ],
+            "size": [
+              12,
+              6
+            ]
+          }
+        ],
+        "params": {
+          "width": 120,
+          "depth": 72,
+          "height": 36,
+          "wall": 2.4,
+          "radius": 8,
+          "hole": 3.4,
+          "port": 26,
+          "vents": 7
+        }
+      },
+      "event": {
+        "op": "export",
+        "volume": 50526.00299788361,
+        "size": [
+          120.0,
+          72.0,
+          36.0
+        ],
+        "valid": true
+      },
+      "ms": 1768.12,
+      "step": {
+        "volume": 50526.00299788427,
+        "size": [
+          120.0,
+          72.0,
+          36.0
+        ],
+        "valid": true,
+        "delta_mm": 0.0,
+        "rel_error": 1.9761969838327786e-14
+      },
+      "stl": {
+        "volume": 50521.83458772784,
+        "size": [
+          120.0,
+          72.0,
+          36.0
+        ],
+        "triangles": 11880,
+        "valid": true,
+        "ms": 11.705,
+        "delta_mm": 0.0,
+        "rel_error": 8.250029505796341e-05
+      }
+    },
+    {
+      "kind": "phone",
+      "model": {
+        "version": 1,
+        "unit": "mm",
+        "kind": "phone",
+        "features": [],
+        "params": {
+          "width": 78,
+          "length": 92,
+          "angle": 32,
+          "gap": 21,
+          "cable": 18
+        }
+      },
+      "event": {
+        "op": "export",
+        "volume": 82710.44220364405,
+        "size": [
+          78.0,
+          96.0,
+          83.34522300697421
+        ],
+        "valid": true
+      },
+      "ms": 278.26,
+      "step": {
+        "volume": 82710.44220364021,
+        "size": [
+          78.0,
+          96.0,
+          83.3452230069744
+        ],
+        "valid": true,
+        "delta_mm": 1.8474111129762605e-13,
+        "rel_error": 4.6407322429331543e-14
+      },
+      "stl": {
+        "volume": 82709.65323508957,
+        "size": [
+          78.0,
+          96.0,
+          83.34522247314453
+        ],
+        "triangles": 1372,
+        "valid": true,
+        "ms": 2.156,
+        "delta_mm": 5.338296773516049e-07,
+        "rel_error": 9.538923181340309e-06
+      }
+    },
+    {
+      "kind": "watch",
+      "model": {
+        "version": 1,
+        "unit": "mm",
+        "kind": "watch",
+        "features": [],
+        "params": {
+          "width": 64,
+          "angle": 5,
+          "diameter": 30,
+          "clearance": 0.3,
+          "recess": 4
+        }
+      },
+      "event": {
+        "op": "export",
+        "volume": 81011.2649656988,
+        "size": [
+          64.0,
+          86.0,
+          88.0725554820711
+        ],
+        "valid": true
+      },
+      "ms": 120.67,
+      "step": {
+        "volume": 81011.26496569552,
+        "size": [
+          64.0,
+          86.0,
+          88.07255548207148
+        ],
+        "valid": true,
+        "delta_mm": 3.836930773104541e-13,
+        "rel_error": 4.0190073491430667e-14
+      },
+      "stl": {
+        "volume": 81011.91505300146,
+        "size": [
+          64.0,
+          86.0,
+          88.07255554199219
+        ],
+        "triangles": 1520,
+        "valid": true,
+        "ms": 1.871,
+        "delta_mm": 5.992109208818874e-08,
+        "rel_error": 8.024653151084138e-06
+      }
+    },
+    {
+      "kind": "box",
+      "model": {
+        "version": 1,
+        "unit": "mm",
+        "kind": "box",
+        "features": [],
+        "params": {
+          "width": 80,
+          "depth": 50,
+          "height": 20,
+          "radius": 5
+        }
+      },
+      "event": {
+        "op": "export",
+        "volume": 79570.7963267949,
+        "size": [
+          80.0,
+          50.0,
+          20.0
+        ],
+        "valid": true
+      },
+      "ms": 52.34,
+      "step": {
+        "volume": 79570.79632679524,
+        "size": [
+          80.0,
+          50.0,
+          20.0
+        ],
+        "valid": true,
+        "delta_mm": 0.0,
+        "rel_error": 4.440892098500626e-15
+      },
+      "stl": {
+        "volume": 79569.91031549376,
+        "size": [
+          80.0,
+          50.0,
+          20.0
+        ],
+        "triangles": 444,
+        "valid": true,
+        "ms": 1.15,
+        "delta_mm": 0.0,
+        "rel_error": 1.1134880408825154e-05
+      }
+    },
+    {
+      "kind": "cylinder",
+      "model": {
+        "version": 1,
+        "unit": "mm",
+        "kind": "cylinder",
+        "features": [],
+        "params": {
+          "diameter": 48,
+          "height": 35,
+          "bore": 10
+        }
+      },
+      "event": {
+        "op": "export",
+        "volume": 60585.61432447916,
+        "size": [
+          48.0,
+          48.0,
+          35.0
+        ],
+        "valid": true
+      },
+      "ms": 15.5,
+      "step": {
+        "volume": 60585.61432448049,
+        "size": [
+          48.0,
+          48.0,
+          35.0
+        ],
+        "valid": true,
+        "delta_mm": 0.0,
+        "rel_error": 2.19824158875781e-14
+      },
+      "stl": {
+        "volume": 60549.46326223916,
+        "size": [
+          47.9892578125,
+          47.99462890625,
+          35.0
+        ],
+        "triangles": 840,
+        "valid": true,
+        "ms": 1.331,
+        "delta_mm": 0.0107421875,
+        "rel_error": 0.0005966938297660151
+      }
+    },
+    {
+      "kind": "enclosure",
+      "model": {
+        "version": 1,
+        "unit": "mm",
+        "kind": "enclosure",
+        "features": [],
+        "params": {
+          "width": 142,
+          "depth": 72,
+          "height": 32,
+          "wall": 2.4,
+          "radius": 8,
+          "hole": 3.2,
+          "port": 22,
+          "vents": 0
+        }
+      },
+      "event": {
+        "op": "export",
+        "volume": 56610.00999808351,
+        "size": [
+          142.0,
+          72.0,
+          32.0
+        ],
+        "valid": true
+      },
+      "ms": 745.22,
+      "step": {
+        "volume": 56610.009998084206,
+        "size": [
+          142.0,
+          72.0,
+          32.0
+        ],
+        "valid": true,
+        "delta_mm": 0.0,
+        "rel_error": 1.2656542480726785e-14
+      },
+      "stl": {
+        "volume": 56605.774751269666,
+        "size": [
+          142.0,
+          72.0,
+          32.0
+        ],
+        "triangles": 5128,
+        "valid": true,
+        "ms": 5.053,
+        "delta_mm": 0.0,
+        "rel_error": 7.481445090662397e-05
+      }
+    }
+  ],
+  "rejected": 6,
+  "rss_kib": 371788,
+  "first_c": 41.0,
+  "peak_c": 55.0,
+  "elapsed_s": 9.32
+}

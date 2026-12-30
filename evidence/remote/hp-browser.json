@@ -1,0 +1,68 @@
+{
+  "origin": "https://maker.momonong.me",
+  "files": {
+    "part.maker.json": 229,
+    "part.step": 598820,
+    "part.stl": 572884,
+    "agent/part.step": 602964,
+    "agent/part.stl": 594084
+  },
+  "errors": [],
+  "responses": [
+    [
+      "/missing",
+      404
+    ],
+    [
+      "/commands",
+      405
+    ],
+    [
+      "/api/jobs",
+      405
+    ]
+  ],
+  "browser": "151.0.7922.34",
+  "blocked": [
+    [
+      "static.cloudflareinsights.com",
+      "csp"
+    ],
+    [
+      "static.cloudflareinsights.com",
+      "csp"
+    ]
+  ],
+  "wasm": {
+    "mime": "application/wasm",
+    "encoding": "gzip"
+  },
+  "readyMs": 12558,
+  "first": "108 × 72 × 32",
+  "render": true,
+  "editWithDebounceMs": 812,
+  "restored": "120 × 72 × 32",
+  "offlineEditReopenExport": true,
+  "methods": [
+    "GET"
+  ],
+  "workers": [
+    "/maker_core/worker.js",
+    "/maker_core/worker.js",
+    "/maker_core/worker.js"
+  ],
+  "agent": {
+    "op": "export",
+    "volume": 50526.00299788327,
+    "size": [
+      120,
+      72,
+      36
+    ],
+    "valid": true
+  },
+  "sources": 9,
+  "postProbe": 405,
+  "mode": "static",
+  "remoteProbe": 405
+}

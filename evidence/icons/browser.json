@@ -1,0 +1,34 @@
+{
+  "preview": false,
+  "browser": "151.0.7922.34",
+  "cards": [
+    {
+      "width": 1440,
+      "count": 20,
+      "rendered": 81.58331298828125
+    },
+    {
+      "width": 768,
+      "count": 20,
+      "rendered": 81.58331298828125
+    },
+    {
+      "width": 390,
+      "count": 20,
+      "rendered": 74.16665649414062
+    }
+  ],
+  "errors": [],
+  "favicon": [
+    {
+      "size": 16,
+      "orange": 28,
+      "teal": 124
+    },
+    {
+      "size": 32,
+      "orange": 156,
+      "teal": 508
+    }
+  ]
+}

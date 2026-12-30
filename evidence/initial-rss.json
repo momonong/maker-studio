@@ -1,0 +1,4367 @@
+{
+  "python": "3.12.3",
+  "os": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+  "node": "v22.22.2",
+  "inputs": {
+    "phone": [
+      {
+        "width": 72
+      },
+      {
+        "width": 86
+      }
+    ],
+    "enclosure": [
+      {
+        "width": 92,
+        "hole": 3.2
+      },
+      {
+        "width": 108,
+        "hole": 4
+      }
+    ],
+    "watch": [
+      {
+        "angle": 12
+      },
+      {
+        "angle": 32
+      }
+    ]
+  },
+  "trials": {
+    "native": {
+      "phone": {
+        "init_ms": 137.456,
+        "peak_kib": 183452,
+        "rows": [
+          {
+            "raw": {
+              "volume": 70499.99307121306,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 14.991,
+            "stl_ms": 1.014,
+            "step_ms": 3.01,
+            "step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59188,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 7.919,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 1.537,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728227,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 10.859,
+            "stl_ms": 0.932,
+            "step_ms": 2.129,
+            "step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59198,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 7.84,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.777,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 70499.99307121306,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 10.665,
+            "stl_ms": 0.8,
+            "step_ms": 2.078,
+            "step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59188,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 7.813,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.808,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728227,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 10.719,
+            "stl_ms": 0.806,
+            "step_ms": 2.091,
+            "step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59198,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 7.856,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.666,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 70499.99307121306,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 10.802,
+            "stl_ms": 0.804,
+            "step_ms": 2.066,
+            "step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59188,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 7.792,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.697,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728227,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 10.721,
+            "stl_ms": 0.799,
+            "step_ms": 2.055,
+            "step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59198,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 7.773,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.664,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "enclosure": {
+        "init_ms": 136.542,
+        "peak_kib": 187812,
+        "rows": [
+          {
+            "raw": {
+              "volume": 28517.290057848124,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 8.881784197001252e-16
+            },
+            "build_ms": 25.237,
+            "stl_ms": 21.881,
+            "step_ms": 3.517,
+            "step": {
+              "volume": 28517.290057848037,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76331,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "read_ms": 11.067,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900714,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 4.067,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503326041e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31902.238747316696,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 24.442,
+            "stl_ms": 20.751,
+            "step_ms": 2.835,
+            "step": {
+              "volume": 31902.23874731661,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76346,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "read_ms": 11.166,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373524,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.367,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740449086e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 28517.290057848124,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 8.881784197001252e-16
+            },
+            "build_ms": 24.615,
+            "stl_ms": 21.018,
+            "step_ms": 2.874,
+            "step": {
+              "volume": 28517.290057848037,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76331,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "read_ms": 10.977,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900714,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.798,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503326041e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31902.238747316696,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 24.382,
+            "stl_ms": 20.094,
+            "step_ms": 2.859,
+            "step": {
+              "volume": 31902.23874731661,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76346,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "read_ms": 11.009,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373524,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.575,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740449086e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 28517.290057848124,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 8.881784197001252e-16
+            },
+            "build_ms": 24.664,
+            "stl_ms": 21.148,
+            "step_ms": 2.87,
+            "step": {
+              "volume": 28517.290057848037,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76331,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "read_ms": 11.15,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900714,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.563,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503326041e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31902.238747316696,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 24.421,
+            "stl_ms": 20.246,
+            "step_ms": 2.897,
+            "step": {
+              "volume": 31902.23874731661,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76346,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "read_ms": 11.046,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373524,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.541,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740449086e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "watch": {
+        "init_ms": 136.842,
+        "peak_kib": 183984,
+        "rows": [
+          {
+            "raw": {
+              "volume": 58686.184308080425,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 6.218,
+            "stl_ms": 2.519,
+            "step_ms": 2.341,
+            "step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "bytes": 33822,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 4.952,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724464378,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.635,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.5833588230893554e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58235.79568775359,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 1.1102230246251565e-16
+            },
+            "build_ms": 5.374,
+            "stl_ms": 2.412,
+            "step_ms": 1.437,
+            "step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "bytes": 33819,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 4.891,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90512039035,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.008,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222268655183854e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58686.184308080425,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 5.349,
+            "stl_ms": 2.254,
+            "step_ms": 1.46,
+            "step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "bytes": 33822,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 4.883,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724464378,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 0.955,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.5833588230893554e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58235.79568775359,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 1.1102230246251565e-16
+            },
+            "build_ms": 5.323,
+            "stl_ms": 2.229,
+            "step_ms": 1.459,
+            "step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "bytes": 33819,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 4.903,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90512039035,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 0.955,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222268655183854e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58686.184308080425,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 5.334,
+            "stl_ms": 2.222,
+            "step_ms": 1.447,
+            "step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "bytes": 33822,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 4.891,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724464378,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 0.948,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.5833588230893554e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58235.79568775359,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 1.1102230246251565e-16
+            },
+            "build_ms": 5.37,
+            "stl_ms": 2.244,
+            "step_ms": 1.483,
+            "step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "bytes": 33819,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 4.868,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90512039035,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 0.947,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222268655183854e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          }
+        ]
+      }
+    },
+    "builder": {
+      "phone": {
+        "init_ms": 1603.095,
+        "peak_kib": 359524,
+        "rows": [
+          {
+            "raw": {
+              "volume": 70499.99307121306,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 20.811,
+            "stl_ms": 2.143,
+            "step_ms": 4.38,
+            "step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59129,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 9.81,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 1.275,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728229,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 4.440892098500626e-16
+            },
+            "build_ms": 19.272,
+            "stl_ms": 1.993,
+            "step_ms": 3.21,
+            "step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59139,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 9.595,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.724,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 70499.99307121306,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 18.54,
+            "stl_ms": 1.96,
+            "step_ms": 3.017,
+            "step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59129,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 9.433,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.675,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728229,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 4.440892098500626e-16
+            },
+            "build_ms": 18.698,
+            "stl_ms": 1.952,
+            "step_ms": 3.065,
+            "step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59139,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 9.449,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.655,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 70499.99307121306,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 18.59,
+            "stl_ms": 1.981,
+            "step_ms": 3.025,
+            "step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59129,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 9.441,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.682,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728229,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102198
+              ],
+              "valid": true,
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 4.440892098500626e-16
+            },
+            "build_ms": 19.819,
+            "stl_ms": 1.998,
+            "step_ms": 3.133,
+            "step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "bytes": 59139,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 9.582,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.736,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "enclosure": {
+        "init_ms": 1606.435,
+        "peak_kib": 389824,
+        "rows": [
+          {
+            "raw": {
+              "volume": 28517.290057848142,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 36.567,
+            "stl_ms": 25.624,
+            "step_ms": 5.394,
+            "step": {
+              "volume": 28517.290057848062,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76300,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.1086244689504383e-15
+            },
+            "read_ms": 13.537,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900692,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 4.015,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503326818154e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31902.23874731667,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 9.992007221626409e-16
+            },
+            "build_ms": 34.152,
+            "stl_ms": 25.194,
+            "step_ms": 4.219,
+            "step": {
+              "volume": 31902.238747316584,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76315,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.774758283725532e-15
+            },
+            "read_ms": 14.296,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373505,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.549,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740504597e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 28517.290057848142,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 34.166,
+            "stl_ms": 25.194,
+            "step_ms": 4.196,
+            "step": {
+              "volume": 28517.290057848062,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76300,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.1086244689504383e-15
+            },
+            "read_ms": 13.238,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900692,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.478,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503326818154e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31902.23874731667,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 9.992007221626409e-16
+            },
+            "build_ms": 34.902,
+            "stl_ms": 24.022,
+            "step_ms": 4.364,
+            "step": {
+              "volume": 31902.238747316584,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76315,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.774758283725532e-15
+            },
+            "read_ms": 13.337,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373505,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.668,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740504597e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 28517.290057848142,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 33.924,
+            "stl_ms": 25.194,
+            "step_ms": 4.197,
+            "step": {
+              "volume": 28517.290057848062,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76300,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.1086244689504383e-15
+            },
+            "read_ms": 13.345,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900692,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 4.019,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503326818154e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31902.23874731667,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 9.992007221626409e-16
+            },
+            "build_ms": 35.383,
+            "stl_ms": 23.616,
+            "step_ms": 4.184,
+            "step": {
+              "volume": 31902.238747316584,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "bytes": 76315,
+              "cylinder": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.774758283725532e-15
+            },
+            "read_ms": 13.147,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373505,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.409,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740504597e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "watch": {
+        "init_ms": 1598.602,
+        "peak_kib": 360896,
+        "rows": [
+          {
+            "raw": {
+              "volume": 58686.18430808044,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 0.0
+            },
+            "build_ms": 9.987,
+            "stl_ms": 3.593,
+            "step_ms": 3.577,
+            "step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "bytes": 33767,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 6.209,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724464378,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.445,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.5833588230893554e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58235.79568775359,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 1.1102230246251565e-16
+            },
+            "build_ms": 8.07,
+            "stl_ms": 3.297,
+            "step_ms": 2.141,
+            "step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "bytes": 33764,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 6.132,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90512039035,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.004,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222268655183854e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58686.18430808044,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 0.0
+            },
+            "build_ms": 8.637,
+            "stl_ms": 3.277,
+            "step_ms": 2.258,
+            "step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "bytes": 33767,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 6.035,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724464378,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 0.94,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.5833588230893554e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58235.79568775359,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 1.1102230246251565e-16
+            },
+            "build_ms": 8.05,
+            "stl_ms": 3.292,
+            "step_ms": 2.199,
+            "step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "bytes": 33764,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 6.009,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90512039035,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 0.941,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222268655183854e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58686.18430808044,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 0.0
+            },
+            "build_ms": 7.96,
+            "stl_ms": 3.237,
+            "step_ms": 2.098,
+            "step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "bytes": 33767,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 5.87,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724464378,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.08,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.5833588230893554e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58235.79568775359,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 1.1102230246251565e-16
+            },
+            "build_ms": 7.975,
+            "stl_ms": 3.452,
+            "step_ms": 2.175,
+            "step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "bytes": 33764,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 5.936,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90512039035,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 0.942,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222268655183854e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "cylinder": true
+            },
+            "ok": true
+          }
+        ]
+      }
+    },
+    "wasm": {
+      "phone": {
+        "init_ms": 189.835,
+        "peak_kib": 521872,
+        "rows": [
+          {
+            "raw": {
+              "valid": true,
+              "volume": 70499.99307121306,
+              "size": [
+                72,
+                85,
+                78.18240827102198
+              ],
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 247.179,
+            "stl_ms": 47.788,
+            "step_ms": 132.73,
+            "step": {
+              "valid": true,
+              "volume": 70499.99307121465,
+              "size": [
+                72,
+                85,
+                78.182408271022
+              ],
+              "bytes": 59223,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 195.638,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 1.294,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "native_step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 84768.32505728229,
+              "size": [
+                86,
+                85,
+                78.18240827102198
+              ],
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 4.440892098500626e-16
+            },
+            "build_ms": 145.532,
+            "stl_ms": 14.246,
+            "step_ms": 15.944,
+            "step": {
+              "valid": true,
+              "volume": 84768.32505728416,
+              "size": [
+                86,
+                85,
+                78.182408271022
+              ],
+              "bytes": 59233,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 73.985,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 1.138,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "native_step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 70499.99307121306,
+              "size": [
+                72,
+                85,
+                78.18240827102198
+              ],
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 135.834,
+            "stl_ms": 13.899,
+            "step_ms": 32.936,
+            "step": {
+              "valid": true,
+              "volume": 70499.99307121465,
+              "size": [
+                72,
+                85,
+                78.182408271022
+              ],
+              "bytes": 59223,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 73.988,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.809,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "native_step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 84768.32505728229,
+              "size": [
+                86,
+                85,
+                78.18240827102198
+              ],
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 4.440892098500626e-16
+            },
+            "build_ms": 135.042,
+            "stl_ms": 13.809,
+            "step_ms": 15.785,
+            "step": {
+              "valid": true,
+              "volume": 84768.32505728416,
+              "size": [
+                86,
+                85,
+                78.182408271022
+              ],
+              "bytes": 59233,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 61.369,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.787,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "native_step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 70499.99307121306,
+              "size": [
+                72,
+                85,
+                78.18240827102198
+              ],
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 0.0
+            },
+            "build_ms": 133.043,
+            "stl_ms": 13.813,
+            "step_ms": 15.794,
+            "step": {
+              "valid": true,
+              "volume": 70499.99307121465,
+              "size": [
+                72,
+                85,
+                78.182408271022
+              ],
+              "bytes": 59223,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 73.645,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.856,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "native_step": {
+              "volume": 70499.99307121465,
+              "size": [
+                72.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 84768.32505728229,
+              "size": [
+                86,
+                85,
+                78.18240827102198
+              ],
+              "delta_mm": 1.4210854715202004e-14,
+              "rel_error": 4.440892098500626e-16
+            },
+            "build_ms": 135.779,
+            "stl_ms": 13.948,
+            "step_ms": 16.583,
+            "step": {
+              "valid": true,
+              "volume": 84768.32505728416,
+              "size": [
+                86,
+                85,
+                78.182408271022
+              ],
+              "bytes": 59233,
+              "cylinder": false,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "read_ms": 73.599,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 60,
+              "valid": true,
+              "ms": 0.777,
+              "bytes": 3084,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "native_step": {
+              "volume": 84768.32505728416,
+              "size": [
+                86.0,
+                85.0,
+                78.182408271022
+              ],
+              "valid": true,
+              "delta_mm": 2.842170943040401e-14,
+              "rel_error": 2.2426505097428162e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "enclosure": {
+        "init_ms": 203.933,
+        "peak_kib": 563012,
+        "rows": [
+          {
+            "raw": {
+              "valid": true,
+              "volume": 28517.290057848124,
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "delta_mm": 0,
+              "rel_error": 8.881784197001252e-16
+            },
+            "build_ms": 423.915,
+            "stl_ms": 239.636,
+            "step_ms": 78.105,
+            "step": {
+              "valid": true,
+              "volume": 28517.290057848037,
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "bytes": 76382,
+              "cylinder": true,
+              "delta_mm": 0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "read_ms": 218.321,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900732,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 4.362,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503325485886e-05
+            },
+            "native_step": {
+              "volume": 28517.290057848037,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 31902.238747316696,
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "delta_mm": 0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 269.989,
+            "stl_ms": 133.986,
+            "step_ms": 20.466,
+            "step": {
+              "valid": true,
+              "volume": 31902.23874731661,
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "bytes": 76397,
+              "cylinder": true,
+              "delta_mm": 0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "read_ms": 88.175,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373524,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.768,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740449086e-05
+            },
+            "native_step": {
+              "volume": 31902.23874731661,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 28517.290057848124,
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "delta_mm": 0,
+              "rel_error": 8.881784197001252e-16
+            },
+            "build_ms": 268.48,
+            "stl_ms": 109.446,
+            "step_ms": 17.053,
+            "step": {
+              "valid": true,
+              "volume": 28517.290057848037,
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "bytes": 76382,
+              "cylinder": true,
+              "delta_mm": 0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "read_ms": 73.848,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900732,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.74,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503325485886e-05
+            },
+            "native_step": {
+              "volume": 28517.290057848037,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 31902.238747316696,
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "delta_mm": 0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 152.343,
+            "stl_ms": 52.819,
+            "step_ms": 17.31,
+            "step": {
+              "valid": true,
+              "volume": 31902.23874731661,
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "bytes": 76397,
+              "cylinder": true,
+              "delta_mm": 0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "read_ms": 54.563,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373524,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.733,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740449086e-05
+            },
+            "native_step": {
+              "volume": 31902.23874731661,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 28517.290057848124,
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "delta_mm": 0,
+              "rel_error": 8.881784197001252e-16
+            },
+            "build_ms": 210.524,
+            "stl_ms": 55.704,
+            "step_ms": 16.442,
+            "step": {
+              "valid": true,
+              "volume": 28517.290057848037,
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "bytes": 76382,
+              "cylinder": true,
+              "delta_mm": 0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "read_ms": 28.546,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28515.831041900732,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.274,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 5.1162503325485886e-05
+            },
+            "native_step": {
+              "volume": 28517.290057848037,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.9968028886505635e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 31902.238747316696,
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "delta_mm": 0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 118.966,
+            "stl_ms": 52.248,
+            "step_ms": 14.008,
+            "step": {
+              "valid": true,
+              "volume": 31902.23874731661,
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "bytes": 76397,
+              "cylinder": true,
+              "delta_mm": 0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "read_ms": 41.199,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31900.898474373524,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 3408,
+              "valid": true,
+              "ms": 3.283,
+              "bytes": 170484,
+              "delta_mm": 0.0,
+              "rel_error": 4.201187740449086e-05
+            },
+            "native_step": {
+              "volume": 31902.23874731661,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.9976021664879227e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "watch": {
+        "init_ms": 191.067,
+        "peak_kib": 502836,
+        "rows": [
+          {
+            "raw": {
+              "valid": true,
+              "volume": 58686.18430808044,
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "delta_mm": 0,
+              "rel_error": 0.0
+            },
+            "build_ms": 124.91,
+            "stl_ms": 59.492,
+            "step_ms": 113.512,
+            "step": {
+              "valid": true,
+              "volume": 58686.18430808005,
+              "size": [
+                60,
+                95,
+                80.295512857237
+              ],
+              "bytes": 33857,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 180.27,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724434477,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.457,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.583358313585805e-05
+            },
+            "native_step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 58235.7956877536,
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "delta_mm": 0,
+              "rel_error": 0.0
+            },
+            "build_ms": 60.731,
+            "stl_ms": 28.2,
+            "step_ms": 15.477,
+            "step": {
+              "valid": true,
+              "volume": 58235.795687752725,
+              "size": [
+                60,
+                95,
+                70.147751500201
+              ],
+              "bytes": 33854,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 31.432,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90511969875,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.122,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222256779350204e-05
+            },
+            "native_step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 58686.18430808044,
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "delta_mm": 0,
+              "rel_error": 0.0
+            },
+            "build_ms": 60.117,
+            "stl_ms": 27.855,
+            "step_ms": 2.545,
+            "step": {
+              "valid": true,
+              "volume": 58686.18430808005,
+              "size": [
+                60,
+                95,
+                80.295512857237
+              ],
+              "bytes": 33857,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 43.864,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724434477,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.082,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.583358313585805e-05
+            },
+            "native_step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 58235.7956877536,
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "delta_mm": 0,
+              "rel_error": 0.0
+            },
+            "build_ms": 60.184,
+            "stl_ms": 15.962,
+            "step_ms": 14.722,
+            "step": {
+              "valid": true,
+              "volume": 58235.795687752725,
+              "size": [
+                60,
+                95,
+                70.147751500201
+              ],
+              "bytes": 33854,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 43.822,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90511969875,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.15,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222256779350204e-05
+            },
+            "native_step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 58686.18430808044,
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "delta_mm": 0,
+              "rel_error": 0.0
+            },
+            "build_ms": 60.448,
+            "stl_ms": 15.817,
+            "step_ms": 14.6,
+            "step": {
+              "valid": true,
+              "volume": 58686.18430808005,
+              "size": [
+                60,
+                95,
+                80.295512857237
+              ],
+              "bytes": 33857,
+              "cylinder": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "read_ms": 43.504,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58688.28724434477,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.061,
+              "bytes": 22684,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 3.583358313585805e-05
+            },
+            "native_step": {
+              "volume": 58686.18430808005,
+              "size": [
+                60.0,
+                95.0,
+                80.295512857237
+              ],
+              "valid": true,
+              "delta_mm": 1.5631940186722204e-13,
+              "rel_error": 6.5503158452884236e-15
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "valid": true,
+              "volume": 58235.7956877536,
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "delta_mm": 0,
+              "rel_error": 0.0
+            },
+            "build_ms": 60.089,
+            "stl_ms": 15.816,
+            "step_ms": 15.45,
+            "step": {
+              "valid": true,
+              "volume": 58235.795687752725,
+              "size": [
+                60,
+                95,
+                70.147751500201
+              ],
+              "bytes": 33854,
+              "cylinder": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "read_ms": 31.539,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.90511969875,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 452,
+              "valid": true,
+              "ms": 1.099,
+              "bytes": 22684,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 3.6222256779350204e-05
+            },
+            "native_step": {
+              "volume": 58235.795687752725,
+              "size": [
+                60.0,
+                95.0,
+                70.147751500201
+              ],
+              "valid": true,
+              "delta_mm": 2.2737367544323206e-13,
+              "rel_error": 1.4988010832439613e-14
+            },
+            "checks": {
+              "raw": true,
+              "stl": true,
+              "step": true,
+              "native_step": true,
+              "cylinder": true
+            },
+            "ok": true
+          }
+        ]
+      }
+    },
+    "mesh": {
+      "phone": {
+        "init_ms": 630.611,
+        "peak_kib": 262848,
+        "rows": [
+          {
+            "raw": {
+              "volume": 70499.99307121307,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102197
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 1.022,
+            "stl_ms": 0.367,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 68,
+              "valid": true,
+              "ms": 1.178,
+              "bytes": 3484,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728226,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102197
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 0.0
+            },
+            "build_ms": 0.279,
+            "stl_ms": 0.177,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 68,
+              "valid": true,
+              "ms": 0.7,
+              "bytes": 3484,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 70499.99307121307,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102197
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 0.281,
+            "stl_ms": 0.15,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 68,
+              "valid": true,
+              "ms": 0.797,
+              "bytes": 3484,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728226,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102197
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 0.0
+            },
+            "build_ms": 0.256,
+            "stl_ms": 0.193,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 68,
+              "valid": true,
+              "ms": 0.681,
+              "bytes": 3484,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 70499.99307121307,
+              "size": [
+                72.0,
+                85.0,
+                78.18240827102197
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.220446049250313e-16
+            },
+            "build_ms": 0.273,
+            "stl_ms": 0.147,
+            "variant": 0,
+            "target": {
+              "size": [
+                72,
+                85,
+                78.18240827102197
+              ],
+              "volume": 70499.99307121306
+            },
+            "stl": {
+              "volume": 70500.00332478178,
+              "size": [
+                72.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 68,
+              "valid": true,
+              "ms": 0.672,
+              "bytes": 3484,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4544070525701613e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 84768.32505728226,
+              "size": [
+                86.0,
+                85.0,
+                78.18240827102197
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 0.0
+            },
+            "build_ms": 0.258,
+            "stl_ms": 0.14,
+            "variant": 1,
+            "target": {
+              "size": [
+                86,
+                85,
+                78.18240827102197
+              ],
+              "volume": 84768.32505728226
+            },
+            "stl": {
+              "volume": 84768.33730460046,
+              "size": [
+                86.0,
+                85.0,
+                78.18241119384766
+              ],
+              "triangles": 68,
+              "valid": true,
+              "ms": 0.658,
+              "bytes": 3484,
+              "delta_mm": 2.922825686368924e-06,
+              "rel_error": 1.4447988894161767e-07
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "enclosure": {
+        "init_ms": 633.68,
+        "peak_kib": 262848,
+        "rows": [
+          {
+            "raw": {
+              "volume": 28516.308159327302,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.443169104977439e-05
+            },
+            "build_ms": 17.716,
+            "stl_ms": 0.834,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28516.30832583478,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 4144,
+              "valid": true,
+              "ms": 4.631,
+              "bytes": 207284,
+              "delta_mm": 0.0,
+              "rel_error": 3.442585222435124e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31901.33677722264,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.8272940379103773e-05
+            },
+            "build_ms": 17.057,
+            "stl_ms": 0.587,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31901.337061018214,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 4144,
+              "valid": true,
+              "ms": 4.264,
+              "bytes": 207284,
+              "delta_mm": 0.0,
+              "rel_error": 2.8264044590442516e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 28516.308159327302,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.443169104977439e-05
+            },
+            "build_ms": 16.754,
+            "stl_ms": 0.662,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28516.30832583478,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 4144,
+              "valid": true,
+              "ms": 4.071,
+              "bytes": 207284,
+              "delta_mm": 0.0,
+              "rel_error": 3.442585222435124e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31901.33677722264,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.8272940379103773e-05
+            },
+            "build_ms": 17.105,
+            "stl_ms": 0.587,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31901.337061018214,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 4144,
+              "valid": true,
+              "ms": 4.338,
+              "bytes": 207284,
+              "delta_mm": 0.0,
+              "rel_error": 2.8264044590442516e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 28516.308159327302,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 3.443169104977439e-05
+            },
+            "build_ms": 16.758,
+            "stl_ms": 0.711,
+            "variant": 0,
+            "target": {
+              "size": [
+                92,
+                60,
+                28
+              ],
+              "volume": 28517.29005784815
+            },
+            "stl": {
+              "volume": 28516.30832583478,
+              "size": [
+                92.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 4144,
+              "valid": true,
+              "ms": 4.65,
+              "bytes": 207284,
+              "delta_mm": 0.0,
+              "rel_error": 3.442585222435124e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 31901.33677722264,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.8272940379103773e-05
+            },
+            "build_ms": 17.02,
+            "stl_ms": 0.647,
+            "variant": 1,
+            "target": {
+              "size": [
+                108,
+                60,
+                28
+              ],
+              "volume": 31902.238747316704
+            },
+            "stl": {
+              "volume": 31901.337061018214,
+              "size": [
+                108.0,
+                60.0,
+                28.0
+              ],
+              "triangles": 4144,
+              "valid": true,
+              "ms": 4.671,
+              "bytes": 207284,
+              "delta_mm": 0.0,
+              "rel_error": 2.8264044590442516e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          }
+        ]
+      },
+      "watch": {
+        "init_ms": 632.855,
+        "peak_kib": 267456,
+        "rows": [
+          {
+            "raw": {
+              "volume": 58687.603491794864,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.4182586262133654e-05
+            },
+            "build_ms": 2.2,
+            "stl_ms": 1.919,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58687.59878254039,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 544,
+              "valid": true,
+              "ms": 1.553,
+              "bytes": 27284,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 2.410234157546043e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58237.21487146801,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.436961146745631e-05
+            },
+            "build_ms": 1.528,
+            "stl_ms": 0.244,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.21632710171,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 544,
+              "valid": true,
+              "ms": 1.237,
+              "bytes": 27284,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 2.4394606982447442e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58687.603491794864,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.4182586262133654e-05
+            },
+            "build_ms": 1.515,
+            "stl_ms": 0.21,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58687.59878254039,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 544,
+              "valid": true,
+              "ms": 1.081,
+              "bytes": 27284,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 2.410234157546043e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58237.21487146801,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.436961146745631e-05
+            },
+            "build_ms": 1.495,
+            "stl_ms": 0.21,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.21632710171,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 544,
+              "valid": true,
+              "ms": 1.07,
+              "bytes": 27284,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 2.4394606982447442e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58687.603491794864,
+              "size": [
+                60.0,
+                95.0,
+                80.29551285723684
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.4182586262133654e-05
+            },
+            "build_ms": 1.506,
+            "stl_ms": 0.207,
+            "variant": 0,
+            "target": {
+              "size": [
+                60,
+                95,
+                80.29551285723684
+              ],
+              "volume": 58686.18430808044
+            },
+            "stl": {
+              "volume": 58687.59878254039,
+              "size": [
+                60.0,
+                95.0,
+                80.2955093383789
+              ],
+              "triangles": 544,
+              "valid": true,
+              "ms": 1.057,
+              "bytes": 27284,
+              "delta_mm": 3.5188579374789697e-06,
+              "rel_error": 2.410234157546043e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          },
+          {
+            "raw": {
+              "volume": 58237.21487146801,
+              "size": [
+                60.0,
+                95.0,
+                70.14775150020122
+              ],
+              "valid": true,
+              "delta_mm": 0.0,
+              "rel_error": 2.436961146745631e-05
+            },
+            "build_ms": 1.5,
+            "stl_ms": 0.205,
+            "variant": 1,
+            "target": {
+              "size": [
+                60,
+                95,
+                70.14775150020122
+              ],
+              "volume": 58235.7956877536
+            },
+            "stl": {
+              "volume": 58237.21632710171,
+              "size": [
+                60.0,
+                95.0,
+                70.14775085449219
+              ],
+              "triangles": 544,
+              "valid": true,
+              "ms": 1.088,
+              "bytes": 27284,
+              "delta_mm": 6.457090364619944e-07,
+              "rel_error": 2.4394606982447442e-05
+            },
+            "checks": {
+              "raw": true,
+              "stl": true
+            },
+            "ok": true
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "native": {
+      "passed": 18,
+      "n": 18,
+      "peak_mib": 183.41,
+      "init_ms": 136.842,
+      "build_ms": 10.761,
+      "stl_ms": 2.249,
+      "step_ms": 2.11,
+      "read_ms": 7.826
+    },
+    "builder": {
+      "passed": 18,
+      "n": 18,
+      "peak_mib": 380.69,
+      "init_ms": 1603.095,
+      "build_ms": 18.985,
+      "stl_ms": 3.295,
+      "step_ms": 3.171,
+      "read_ms": 9.515
+    },
+    "wasm": {
+      "passed": 18,
+      "n": 18,
+      "peak_mib": 549.82,
+      "init_ms": 191.067,
+      "build_ms": 135.411,
+      "stl_ms": 28.027,
+      "step_ms": 16.193,
+      "read_ms": 67.484
+    },
+    "mesh": {
+      "passed": 18,
+      "n": 18,
+      "peak_mib": 261.19,
+      "init_ms": 632.855,
+      "build_ms": 1.51,
+      "stl_ms": 0.227
+    }
+  }
+}

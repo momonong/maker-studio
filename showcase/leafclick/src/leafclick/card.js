@@ -1,3 +1,4 @@
+import {t} from './locale.js'
 import {col,finishes,switches,heights} from './design.js'
 export async function createCard(src,d){
  const device=new Image()
@@ -20,10 +21,10 @@ export async function createCard(src,d){
  ;['Case','Left key','Right key'].forEach((part,i)=>{
     const x=180+300*i,v=d[['body','left','right'][i]]
     rect(x-38,677,76,76,38,v);g.strokeStyle='#0001';g.stroke()
-    text(col(v).startsWith('#') ? part : part+' · '+col(v),x,807,28,650,'#252629','center',276)
+    text(col(v).startsWith('#') ? t(part) : t(part)+' · '+t(col(v)),x,807,28,650,'#252629','center',276)
     text(v.toUpperCase(),x,850,23,550,muted,'center')
  })
  rect(54,904,852,2,1,'#e6e8ea')
- text([finishes[d.finish],heights[d.height],switches[d.switch].name].join('    /    '),480,1001,34,700,'#252629','center')
+ text([finishes[d.finish],heights[d.height],switches[d.switch].name].map(t).join('    /    '),480,1001,34,700,'#252629','center')
  return c.toDataURL('image/png')
 }

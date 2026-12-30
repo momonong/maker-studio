@@ -1,0 +1,100 @@
+{
+  "model": {
+    "version": 1,
+    "unit": "mm",
+    "kind": "enclosure",
+    "features": [
+      {
+        "op": "cut",
+        "shape": "cylinder",
+        "at": [
+          0,
+          0,
+          -1
+        ],
+        "size": [
+          12,
+          6
+        ]
+      }
+    ],
+    "params": {
+      "width": 120,
+      "depth": 72,
+      "height": 36,
+      "wall": 2.4,
+      "radius": 8,
+      "hole": 3.4,
+      "port": 26,
+      "vents": 7
+    }
+  },
+  "events": [
+    {
+      "op": "create",
+      "volume": 44071.233800841976,
+      "size": [
+        108.0,
+        72.0,
+        32.0
+      ],
+      "valid": true
+    },
+    {
+      "op": "set",
+      "volume": 50797.43660315368,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true
+    },
+    {
+      "op": "feature",
+      "volume": 50526.00299788361,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true
+    },
+    {
+      "op": "validate",
+      "volume": 50526.00299788361,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true
+    },
+    {
+      "op": "export",
+      "volume": 50526.00299788361,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true
+    },
+    {
+      "op": "export",
+      "volume": 50526.00299788361,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true
+    }
+  ],
+  "exports": [
+    "part.step",
+    "part.stl"
+  ],
+  "elapsed_s": 4.0,
+  "route": "https://maker.momonong.me/api/jobs"
+}

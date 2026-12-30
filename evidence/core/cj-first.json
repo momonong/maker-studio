@@ -1,0 +1,111 @@
+{
+  "limits": {
+    "memory.max": "891289600",
+    "memory.swap.max": "0",
+    "cpu.max": "70000 100000",
+    "pids.max": "24"
+  },
+  "load_ms": 4834.99,
+  "rows": [
+    {
+      "holes": 4,
+      "build_ms": 11.4,
+      "export_ms": 55.55,
+      "read_ms": 10.25,
+      "total_ms": 77.19,
+      "step_bytes": 29935,
+      "stl_bytes": 85484,
+      "step_volume_error": 2.000888343900442e-11,
+      "triangles": 1708
+    },
+    {
+      "holes": 16,
+      "build_ms": 33.3,
+      "export_ms": 171.18,
+      "read_ms": 25.81,
+      "total_ms": 230.29,
+      "step_bytes": 74929,
+      "stl_bytes": 339884,
+      "step_volume_error": 1.4551915228366852e-11,
+      "triangles": 6796
+    },
+    {
+      "holes": 32,
+      "build_ms": 96.94,
+      "export_ms": 380.79,
+      "read_ms": 76.05,
+      "total_ms": 553.78,
+      "step_bytes": 135878,
+      "stl_bytes": 679084,
+      "step_volume_error": 2.1827872842550278e-11,
+      "triangles": 13580
+    },
+    {
+      "holes": 16,
+      "build_ms": 34.98,
+      "export_ms": 172.18,
+      "read_ms": 25.05,
+      "total_ms": 232.21,
+      "step_bytes": 74929,
+      "stl_bytes": 339884,
+      "step_volume_error": 1.4551915228366852e-11,
+      "triangles": 6796
+    },
+    {
+      "holes": 32,
+      "build_ms": 94.83,
+      "export_ms": 377.08,
+      "read_ms": 76.92,
+      "total_ms": 548.83,
+      "step_bytes": 135878,
+      "stl_bytes": 679084,
+      "step_volume_error": 2.1827872842550278e-11,
+      "triangles": 13580
+    },
+    {
+      "holes": 16,
+      "build_ms": 32.85,
+      "export_ms": 172.29,
+      "read_ms": 24.97,
+      "total_ms": 230.11,
+      "step_bytes": 74929,
+      "stl_bytes": 339884,
+      "step_volume_error": 1.4551915228366852e-11,
+      "triangles": 6796
+    },
+    {
+      "holes": 32,
+      "build_ms": 101.92,
+      "export_ms": 380.76,
+      "read_ms": 75.72,
+      "total_ms": 558.4,
+      "step_bytes": 135878,
+      "stl_bytes": 679084,
+      "step_volume_error": 2.1827872842550278e-11,
+      "triangles": 13580
+    }
+  ],
+  "seconds": 7.283,
+  "peak_kib": 388384,
+  "memory_peak": 249372672,
+  "initial_c": 41,
+  "peak_c": 56,
+  "end_c": 56,
+  "samples": 18,
+  "events": [
+    "low 0",
+    "high 0",
+    "max 0",
+    "oom 0",
+    "oom_kill 0",
+    "oom_group_kill 0",
+    "sock_throttled 0"
+  ],
+  "warnings": [
+    "nanobind: leaked 168 instances!",
+    "nanobind: leaked 2 keep_alive records!",
+    "nanobind: leaked 1659 types!",
+    "nanobind: leaked 29134 functions!",
+    "nanobind: this is likely caused by a reference counting issue in the binding code."
+  ]
+}

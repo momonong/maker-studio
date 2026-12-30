@@ -1,0 +1,22 @@
+{
+  "deploy/sources.py": "7ccb570308e6f1cc856b69d085acc4d92927ee57fe8acca0bfb54648bc34d1dd",
+  "deploy/web_release.py": "d684e52d868e9ffd5644d87f4058fc2bf519c37ca4a085fb3aa14a1303537949",
+  "maker_core/__init__.py": "a334f9786475491785179dd8af0291c8d169b0197e0e41b0c1bdafe3fd9bd0fd",
+  "maker_core/__main__.py": "fa7b118094e081f87b9020179333675bcc33bdad1d41cf050c4eda31f7e92cdd",
+  "maker_core/cli.mjs": "5f1e885a7ad9e3894cd903d0b71a7d2984dac6a1f5f5ed6ba8ebe4507478207b",
+  "maker_core/client.js": "f15f7bc84dce3e24786a6a4c247ad21050945d5a672f63432a08e2d6d93b06e8",
+  "maker_core/contract.json": "3b1fee2c7aaf455c324a1d4bcffdd0f5ed0f6dd23324596989dedb6442a140f6",
+  "maker_core/geometry.js": "430abdf0a39fe7f02e5dea64e8285c5428fd369ad8d6796a0ad7e705323cea5e",
+  "maker_core/kernel.py": "7c16c9c2cb1f8abe818ca2360a6731e2e7c390c0d7d134e9c2e461999d753a75",
+  "maker_core/model.py": "7f9759ee4a12fa5a041013ca52f6152360a46ae45c49b983f73bb0321971232b",
+  "maker_core/parts.py": "4d1f0c1c5ded693527fb35fa7cdc79f4bd1d89e54185d807697bf00b4f297fed",
+  "maker_core/wasm.js": "6b1b45d267ae343e78ac72420ca9bfcb56ea022c114b830e1dc5b6734ba2d437",
+  "maker_core/worker.js": "8060fa1a523d8ffe97a56ec261eb4e01a0b598e1b8148af67c941d17fe58c722",
+  "package-lock.json": "33b3af169950bf3ca021ac6cbff34620319a3f8d370ed7f0ed6fdd8ed983ff21",
+  "studio/assets.py": "7a2b0445f03c7b0423e1b49e6ff591c9717eac7bddd4ae23832df048fd3013e2",
+  "studio/hosted.py": "92b51bf797b4a1cdb73734d0e76a38060e5025c41a1e39aebf477c7062f5d655",
+  "uv.lock": "f5c80451841290e1e92416919f41fe139ae6d3475ab7058c01070305a46d4a84",
+  "web/app.js": "eb0d437b45cfd23967b8dbb6b445d094264edf2627e1a972ae1304cf904cdfc9",
+  "web/index.html": "fa97c9dfab2a9845798ae41a949ea9d7e245002f9f2fc39f2b26453ac2268f36",
+  "web/style.css": "e3f0721db036cac7bb117c40cb0275c5ae9be6b1268c60e14f7ddcfae82c5ae4"
+}

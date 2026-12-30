@@ -1,0 +1,11 @@
+{
+  "model": null,
+  "commands": [
+    {"op": "create", "kind": "enclosure"},
+    {"op": "set", "params": {"width": 120, "height": 36, "port": 26, "hole": 3.4}},
+    {"op": "feature", "feature": {"op": "cut", "shape": "cylinder", "at": [0, 0, -1], "size": [12, 6]}},
+    {"op": "validate"},
+    {"op": "export", "format": "step"},
+    {"op": "export", "format": "stl"}
+  ]
+}

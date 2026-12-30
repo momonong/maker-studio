@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "unit": "mm",
+  "kind": "enclosure",
+  "features": [
+    {
+      "op": "cut",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        -1
+      ],
+      "size": [
+        12,
+        6
+      ]
+    }
+  ],
+  "params": {
+    "width": 120,
+    "depth": 72,
+    "height": 36,
+    "wall": 2.4,
+    "radius": 8,
+    "hole": 3.4,
+    "port": 26,
+    "vents": 7
+  }
+}

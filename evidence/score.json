@@ -1,0 +1,114 @@
+{
+  "native": {
+    "evidence": [
+      "YYYYY",
+      "YYY.Y",
+      "YYYY.",
+      "YYYYY",
+      "YY.YY",
+      "YYYY.",
+      "YYYYY",
+      "YYYY.",
+      "YYY.Y",
+      "YYYY."
+    ],
+    "scores": [
+      5,
+      4,
+      4,
+      5,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4
+    ],
+    "total": 88.0,
+    "eligible": true
+  },
+  "builder": {
+    "evidence": [
+      "YYYYY",
+      "YYYYY",
+      "YYYYY",
+      "YYYYY",
+      "YYYY.",
+      "YYYY.",
+      "YYY..",
+      "YYYYY",
+      "YYY.Y",
+      "YYYYY"
+    ],
+    "scores": [
+      5,
+      5,
+      5,
+      5,
+      4,
+      4,
+      3,
+      5,
+      4,
+      5
+    ],
+    "total": 91.0,
+    "eligible": true
+  },
+  "wasm": {
+    "evidence": [
+      "YYYYY",
+      "YYYYY",
+      "YYYY.",
+      "YYYYY",
+      "YYYYY",
+      "YYYYY",
+      "Y...Y",
+      "YYYY.",
+      "YYY.Y",
+      "YYYYY"
+    ],
+    "scores": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      5,
+      2,
+      4,
+      4,
+      5
+    ],
+    "total": 88.4,
+    "eligible": true
+  },
+  "mesh": {
+    "evidence": [
+      "YYY..",
+      "YYYY.",
+      "YYY..",
+      "YYYYY",
+      "YYY.Y",
+      "YYYY.",
+      "YYYY.",
+      "Y..Y.",
+      "YYYYY",
+      "YYYYY"
+    ],
+    "scores": [
+      3,
+      4,
+      3,
+      5,
+      4,
+      4,
+      4,
+      2,
+      5,
+      5
+    ],
+    "total": 74.2,
+    "eligible": false
+  }
+}

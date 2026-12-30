@@ -1,10 +1,10 @@
 # LeafClick · Maker Studio
 
-[Open Show & Share](https://leafclick-showcase.morrischen2-9.chatgpt.site/) · [Add a link to your workspace](INTEGRATION.md)
+[Open Show & Share](https://maker.momonong.me/showcase/leafclick/) · [Add a link to your workspace](INTEGRATION.md)
 
 LeafClick is an interactive example of a two-key Bluetooth page turner. Choose a case material, color each keycap, and compare standard and low-profile switches. Drag the device to rotate it. Tap a key or use the keyboard arrows to turn pages. The book button opens a short sample.
 
-**Version 0.2.0** keeps the original model and controls, adds an English interface, and fits the controls on narrow phone screens. Existing design links and locally saved favorites still work.
+**Maker Studio 0.2.0** includes the original model and controls, with Traditional Chinese by default and an English switch. The language preference stays in this browser. Existing design links and locally saved favorites still work.
 
 ## Show & Share
 
@@ -28,6 +28,8 @@ npm run package
 Open [the local showcase](http://127.0.0.1:3000/). On Windows, use `node server/run.mjs --showcase` for the last step. You can also open `dist/showcase/leafclick/index.html` directly. The build embeds the assets and license notices. The integration bundle is in `dist/integration/`.
 
 ## Optional local accounts
+
+These scripts belong to the standalone reference. Maker Studio uses its existing authentication and never starts this server in production.
 
 For a private copy of this example, run the commands below after building. Replace `reader` with your local username and enter a unique password of 12 to 256 characters at the hidden prompts.
 

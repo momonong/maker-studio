@@ -30,3 +30,13 @@ test('locally generated QR codes carry only a working showcase URL',()=>{
   qrCanvas(canvas,url)
   assert.equal(jsQR(canvas.rgba,canvas.width,canvas.height)?.data,url)
 })
+
+test('links keep the legacy fragment but only read the six public fields',()=>{
+  const selection={get project(){throw Error('Private project must not be read')}}
+  const legacy='9acfb9-f6f3e9-ff9861-clear-low-red'
+  assert.equal(shareURL({...decode(legacy)}),'https://maker.momonong.me/showcase/leafclick/#leaf='+legacy)
+  assert.equal(shareURL(selection),shareURL(defaults))
+  for(const bad of [{finish:'#clear'},{height:'low&x=y'},{switch:'__proto__'},{left:'abc#fff'},{right:null}]){
+    assert.throws(()=>shareURL(bad),TypeError)
+  }
+})

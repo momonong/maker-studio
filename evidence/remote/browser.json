@@ -1,0 +1,22 @@
+{
+  "live": true,
+  "errors": [],
+  "files": {
+    "part.maker.json": 229,
+    "part.step": 567162,
+    "part.stl": 572884
+  },
+  "requests": {
+    "POST": 6,
+    "GET": 13,
+    "DELETE": 1
+  },
+  "workers": 2,
+  "wasm": 2,
+  "outside": [
+    "static.cloudflareinsights.com",
+    "static.cloudflareinsights.com"
+  ],
+  "browser": "151.0.7922.34",
+  "remoteFirstNoWasm": true
+}

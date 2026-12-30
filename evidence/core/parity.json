@@ -1,0 +1,409 @@
+[
+  {
+    "kind": "enclosure",
+    "events": [
+      "create",
+      "set",
+      "feature",
+      "validate",
+      "export",
+      "export"
+    ],
+    "native": {
+      "op": "export",
+      "volume": 50526.00299788361,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "export",
+      "volume": 50526.00299788327,
+      "size": [
+        120,
+        72,
+        36
+      ],
+      "valid": true
+    },
+    "step": {
+      "volume": 50526.00299788425,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true,
+      "delta_mm": 0.0,
+      "rel_error": 1.2656542480726785e-14
+    },
+    "stl": {
+      "volume": 50521.834587727884,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "triangles": 11880,
+      "valid": true,
+      "ms": 11.653,
+      "delta_mm": 0.0,
+      "rel_error": 8.250029506395862e-05
+    }
+  },
+  {
+    "kind": "phone",
+    "events": [
+      "create",
+      "set",
+      "validate",
+      "export",
+      "export"
+    ],
+    "native": {
+      "op": "export",
+      "volume": 82710.44220364405,
+      "size": [
+        78.0,
+        96.0,
+        83.34522300697421
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "export",
+      "volume": 82710.44220364405,
+      "size": [
+        78,
+        96,
+        83.34522300697421
+      ],
+      "valid": true
+    },
+    "step": {
+      "volume": 82710.44220364017,
+      "size": [
+        78.0,
+        96.0,
+        83.3452230069744
+      ],
+      "valid": true,
+      "delta_mm": 1.8474111129762605e-13,
+      "rel_error": 4.696243394164412e-14
+    },
+    "stl": {
+      "volume": 82709.65323203133,
+      "size": [
+        78.0,
+        96.0,
+        83.34522247314453
+      ],
+      "triangles": 1372,
+      "valid": true,
+      "ms": 2.057,
+      "delta_mm": 5.338296773516049e-07,
+      "rel_error": 9.538960156763032e-06
+    }
+  },
+  {
+    "kind": "watch",
+    "events": [
+      "create",
+      "set",
+      "validate",
+      "export",
+      "export"
+    ],
+    "native": {
+      "op": "export",
+      "volume": 81011.2649656988,
+      "size": [
+        64.0,
+        86.0,
+        88.0725554820711
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "export",
+      "volume": 81011.26496569878,
+      "size": [
+        64,
+        86,
+        88.0725554820711
+      ],
+      "valid": true
+    },
+    "step": {
+      "volume": 81011.26496569527,
+      "size": [
+        64.0,
+        86.0,
+        88.07255548207148
+      ],
+      "valid": true,
+      "delta_mm": 3.836930773104541e-13,
+      "rel_error": 4.363176486776865e-14
+    },
+    "stl": {
+      "volume": 81011.91514100725,
+      "size": [
+        64.0,
+        86.0,
+        88.07255554199219
+      ],
+      "triangles": 1520,
+      "valid": true,
+      "ms": 1.871,
+      "delta_mm": 5.992109208818874e-08,
+      "rel_error": 8.025739490991057e-06
+    }
+  },
+  {
+    "kind": "box",
+    "events": [
+      "create",
+      "set",
+      "validate",
+      "export",
+      "export"
+    ],
+    "native": {
+      "op": "export",
+      "volume": 79570.7963267949,
+      "size": [
+        80.0,
+        50.0,
+        20.0
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "export",
+      "volume": 79570.7963267949,
+      "size": [
+        80,
+        50,
+        20
+      ],
+      "valid": true
+    },
+    "step": {
+      "volume": 79570.79632679545,
+      "size": [
+        80.0,
+        50.0,
+        20.0
+      ],
+      "valid": true,
+      "delta_mm": 0.0,
+      "rel_error": 6.8833827526759706e-15
+    },
+    "stl": {
+      "volume": 79569.91031549376,
+      "size": [
+        80.0,
+        50.0,
+        20.0
+      ],
+      "triangles": 444,
+      "valid": true,
+      "ms": 1.14,
+      "delta_mm": 0.0,
+      "rel_error": 1.1134880408825154e-05
+    }
+  },
+  {
+    "kind": "cylinder",
+    "events": [
+      "create",
+      "set",
+      "validate",
+      "export",
+      "export"
+    ],
+    "native": {
+      "op": "export",
+      "volume": 60585.61432447916,
+      "size": [
+        48.0,
+        48.0,
+        35.0
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "export",
+      "volume": 60585.61432447916,
+      "size": [
+        48,
+        48,
+        35
+      ],
+      "valid": true
+    },
+    "step": {
+      "volume": 60585.61432448049,
+      "size": [
+        48.0,
+        48.0,
+        35.0
+      ],
+      "valid": true,
+      "delta_mm": 0.0,
+      "rel_error": 2.19824158875781e-14
+    },
+    "stl": {
+      "volume": 60549.46326223917,
+      "size": [
+        47.9892578125,
+        47.99462890625,
+        35.0
+      ],
+      "triangles": 840,
+      "valid": true,
+      "ms": 1.36,
+      "delta_mm": 0.0107421875,
+      "rel_error": 0.0005966938297657931
+    }
+  },
+  {
+    "kind": "enclosure",
+    "events": [
+      "create",
+      "set",
+      "validate",
+      "export",
+      "export"
+    ],
+    "native": {
+      "op": "export",
+      "volume": 56610.00999808351,
+      "size": [
+        142.0,
+        72.0,
+        32.0
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "export",
+      "volume": 56610.00999808349,
+      "size": [
+        142,
+        72,
+        32
+      ],
+      "valid": true
+    },
+    "step": {
+      "volume": 56610.009998084555,
+      "size": [
+        142.0,
+        72.0,
+        32.0
+      ],
+      "valid": true,
+      "delta_mm": 0.0,
+      "rel_error": 1.84297022087776e-14
+    },
+    "stl": {
+      "volume": 56605.774750003446,
+      "size": [
+        142.0,
+        72.0,
+        32.0
+      ],
+      "triangles": 5128,
+      "valid": true,
+      "ms": 5.025,
+      "delta_mm": 0.0,
+      "rel_error": 7.481447327428725e-05
+    }
+  },
+  {
+    "kind": "box",
+    "events": [
+      "create",
+      "feature",
+      "replace",
+      "remove",
+      "validate"
+    ],
+    "native": {
+      "op": "validate",
+      "volume": 79999.99999999999,
+      "size": [
+        80.0,
+        50.0,
+        20.0
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "validate",
+      "volume": 79999.99999999999,
+      "size": [
+        80,
+        50,
+        20
+      ],
+      "valid": true
+    }
+  },
+  {
+    "kind": "enclosure",
+    "events": [
+      "validate",
+      "export",
+      "export"
+    ],
+    "native": {
+      "op": "export",
+      "volume": 50526.00299788361,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true
+    },
+    "wasm": {
+      "op": "export",
+      "volume": 50526.00299788327,
+      "size": [
+        120,
+        72,
+        36
+      ],
+      "valid": true
+    },
+    "step": {
+      "volume": 50526.00299788425,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "valid": true,
+      "delta_mm": 0.0,
+      "rel_error": 1.2656542480726785e-14
+    },
+    "stl": {
+      "volume": 50521.834587727884,
+      "size": [
+        120.0,
+        72.0,
+        36.0
+      ],
+      "triangles": 11880,
+      "valid": true,
+      "ms": 11.183,
+      "delta_mm": 0.0,
+      "rel_error": 8.250029506395862e-05
+    }
+  }
+]
