@@ -4,6 +4,7 @@ cd "$(dirname "$0")"
 case "${1:-help}" in
   account) shift; exec node scripts/accounts.mjs "$@" ;;
   start) exec node server/run.mjs ;;
-  share) exec node server/run.mjs --share ;;
-  *) printf '%s\n' './maker account add <username>' './maker account list' './maker account passwd <username>' './maker account disable <username>' './maker account enable <username>' './maker start' './maker share' ;;
+  showcase) exec node server/run.mjs --showcase ;;
+  share) exec node server/run.mjs --share --showcase ;;
+  *) printf '%s\n' './maker account add <username>' './maker account list' './maker account passwd <username>' './maker account disable <username>' './maker account enable <username>' './maker start' './maker showcase' './maker share' ;;
 esac

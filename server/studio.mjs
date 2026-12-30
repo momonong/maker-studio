@@ -5,8 +5,9 @@ import { authenticate, isActive, normalizeUsername } from './accounts.mjs'
 
 const login = await readFile(new URL('./login.html',import.meta.url),'utf8')
 const app = await readFile(new URL('../dist/index.html',import.meta.url),'utf8')
+const showcase = await readFile(new URL('../dist/showcase/leafclick/index.html',import.meta.url),'utf8')
 const expires = 12*60*60
-export function studio({secure=false,publicOrigin=''}={}){
+export function studio({secure=false,publicOrigin='',showcaseOnly=false}={}){
  const sessions=new Map(), failures=new Map()
  const cookie=secure?'__Host-maker':'maker'
  const setCookie=(id,age)=>cookie+'='+id+'; Path=/; HttpOnly; SameSite=Lax; Max-Age='+age+(secure?'; Secure':'')
@@ -26,7 +27,11 @@ export function studio({secure=false,publicOrigin=''}={}){
      const origin=publicOrigin||local
      if(!publicOrigin&&!/^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(local))return end(403)
      const path=req.url?.split('?')[0]
-     if(!['/','/logout'].includes(path))return end(404)
+     if(path==='/showcase/leafclick/'||path==='/showcase/leafclick'||(showcaseOnly&&path==='/')){
+       if(req.method!=='GET'&&req.method!=='HEAD')return end(405)
+       return end(200,req.method==='HEAD'?'':showcase)
+     }
+     if(showcaseOnly||!['/','/logout'].includes(path))return end(404)
      const raw=(req.headers.cookie||'').split(/;\s*/).find(k=>k.startsWith(cookie+'='))
      const id=raw?.slice(cookie.length+1)
      const now=Date.now()

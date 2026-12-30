@@ -70,3 +70,25 @@ test('CLI and session lifecycle with a shared design',async t=>{
  for(let i=0;i<6;i++)assert.equal((await post('bad')).status,401)
  assert.equal((await post('bad')).status,429)
 })
+
+test('public view has no account data, private routes stay protected',async t=>{
+ for(const showcaseOnly of [true,false]){
+   const server=studio({showcaseOnly})
+   t.after(()=>server.close())
+   server.listen(0,'127.0.0.1')
+   await once(server,'listening')
+   const base='http://127.0.0.1:'+server.address().port
+   const root=await (await fetch(base+'/')).text()
+   if(showcaseOnly)assert.match(root,/data-showcase="leafclick"/)
+   else assert.match(root,/登入工作台/)
+   const shared=await fetch(base+'/showcase/leafclick/')
+   assert.equal(shared.status,200)
+   assert.equal(shared.headers.get('set-cookie'),null)
+   const html=await shared.text()
+   assert.match(html,/<html data-showcase="leafclick"/)
+   assert.doesNotMatch(html,/<html data-account=/)
+   assert.equal((await fetch(base+'/showcase/leafclick/',{method:'POST'})).status,405)
+   assert.equal((await fetch(base+'/.maker-data/accounts.json')).status,404)
+   if(showcaseOnly)assert.equal((await fetch(base+'/logout',{method:'POST'})).status,404)
+ }
+})

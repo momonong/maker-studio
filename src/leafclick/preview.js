@@ -6,7 +6,7 @@ export function preview(viewer,onTap,onView,onDown,onUp){
   let engine,view='angle',state,press,gesture
   function fallback(){
     engine=null;canvas.hidden=true;svg.removeAttribute('hidden')
-    document.querySelector('#tips').textContent='切換視角 · 點按鍵帽試翻頁'
+    document.querySelector('#gesture').textContent='切換視角'
     if(state)drawBackup(svg,state,view,press)
   }
   try{engine=device(canvas)}catch{fallback()}

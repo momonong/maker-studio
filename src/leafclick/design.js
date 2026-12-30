@@ -18,6 +18,12 @@ export const switches={
   silent:{name:'靜音紅軸',color:'#eb9cae',text:'低噪線性',hint:'減震結構能減輕觸底聲，適合睡前閱讀。'}
 }
 export const defaults={...presets[0].design,height:'normal',switch:'brown'}
+export function parseHex(value){
+  if(typeof value!=='string')return null
+  const digits=value.trim().replace(/^#/,'').toLowerCase()
+  if(!/^(?:[0-9a-f]{3}|[0-9a-f]{6})$/.test(digits))return null
+  return '#'+(digits.length===3?digits.replace(/./g,c=>c+c):digits)
+}
 const fields=['body','left','right','finish','height','switch']
 export const encode=d=>fields.map(k=>d[k].replace('#','')).join('-')
 export function decode(code){

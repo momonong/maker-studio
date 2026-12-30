@@ -3,11 +3,11 @@ import p1 from './leafclick/preset-1.png'
 import p2 from './leafclick/preset-2.png'
 import p3 from './leafclick/preset-3.png'
 import {createElement,Heart,Share2,Box,RotateCcw,Maximize,Minimize,ChevronLeft,ChevronRight,BookOpen,Orbit,X,Shuffle,Volume2,VolumeX,CircleHelp,Check,Plus,Trash2,Copy,Download} from 'lucide'
-import {colors,defaults,presets,finishes,heights,switches,encode,decode,col,summary} from './leafclick/design.js'
+import {colors,defaults,presets,finishes,heights,switches,encode,decode,col,summary,parseHex} from './leafclick/design.js'
 import {playKey,warmAudio} from './leafclick/sound.js'
 import {preview} from './leafclick/preview.js'
 import {profile,switchIcon} from './leafclick/symbols.js'
-import {createCard} from './leafclick/card.js'
+import {sharePanel} from './leafclick/share-panel.js'
 
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
 const icons={Heart,Share2,Box,RotateCcw,Maximize,Minimize,ChevronLeft,ChevronRight,BookOpen,Orbit,X,Shuffle,Volume2,VolumeX,CircleHelp,Check,Plus,Trash2,Copy,Download}
@@ -23,8 +23,9 @@ function toast(t){
  const a=$('#toast');a.hidden=false;a.textContent=t
  clearTimeout(toastTimer);toastTimer=setTimeout(()=>a.hidden=true,2100)
 }
-const account=document.documentElement.dataset.account
-const storageKey='maker-studio.leafclick.v1.'+(account||'local')
+const publicView=document.documentElement.dataset.showcase==='leafclick'
+const account=publicView?null:document.documentElement.dataset.account
+const storageKey='maker-studio.leafclick.v1.'+(publicView?'showcase':account||'local')
 if(account){
   const form=document.createElement('form')
   form.action='/logout';form.method='post'
@@ -110,9 +111,37 @@ options('finish',finishes,(k,v)=>`<i class="ball ${k}"></i>${v}`)
 options('height',heights,(k,v)=>profile(k==='low')+v)
 options('switch',switches,(k,v)=>switchIcon(v.color)+`<span class="switchLabel">${v.name}<small>${v.text}</small></span>`)
 $('#presets').innerHTML=presets.map(({name},i)=>`<button class="preset" data-preset="${i}"><img alt="">${name}</button>`).join('')
+const hex=$('#hex')
+function hexError(invalid){
+ hex.setAttribute('aria-invalid',String(invalid))
+ $('#colorLabel').hidden=invalid
+ $('#hexError').hidden=!invalid
+}
+function syncHex(){
+ hex.value=d[part].toUpperCase()
+ hex.setAttribute('aria-label',partNames[part]+' HEX 色號')
+ hexError(false)
+}
+// Keep unfinished edits in the field, outside the saved and shared design.
+hex.onfocus=()=>hex.select()
+hex.oninput=()=>hexError(!/^#?[0-9a-f]{0,6}$/i.test(hex.value.trim()))
+hex.onkeydown=e=>{
+ if(e.isComposing||!['Enter','Escape'].includes(e.key))return
+ e.preventDefault()
+ if(e.key==='Escape')syncHex()
+ else if(!parseHex(hex.value)){hexError(true);hex.select();return}
+ hex.blur()
+}
+hex.onblur=()=>{
+ const color=parseHex(hex.value)
+ if(!color)toast('請輸入 3 或 6 位 HEX 色號，例如 #ABC 或 #9ACFB9')
+ if(color&&color!==d[part])change({[part]:color})
+ else syncHex()
+}
 function palette(){
  const c=d[part],other=!swatches.includes(c)
- $('#colorLabel').textContent=col(c)
+ $('#colorLabel').textContent=colors[c]||'自訂'
+ syncHex()
  all('[data-part]').forEach(b=>{pressed(b,b.dataset.part===part);b.style.setProperty('--dot',d[b.dataset.part])})
  all('[data-color]').forEach(b=>{
    const on=b.dataset.color===c
@@ -192,32 +221,9 @@ $('#library').onclick=()=>{
    content.append(row)
  })
 }
-$('#share').onclick=async()=>{
- const code=encode(d),url=new URL(location.href);url.hash='leaf='+code
- const online=/^https?:$/.test(url.protocol)
- open('分享設計',`<img id="card" alt="LeafClick 設計卡" hidden><p id="cardWait">正在製作設計卡…</p>
- ${online?'<input id="link" readonly aria-label="設計連結"><button class="strong" id="copy">'+icon('Copy')+'複製設計連結</button><small>開啟連結即可還原搭配。對方需要有網站的瀏覽權限。</small>':'<small>可將設計卡或含這組搭配的離線網頁傳給朋友。</small>'}
- <a id="download" download="LeafClick-${code}.png" hidden>下載設計卡 PNG</a>
- <a id="portable" download="LeafClick-${code}.html">下載互動網頁 HTML</a>`)
- const card=$('#card'),wait=$('#cardWait'),download=$('#download')
- if(online){
-   const link=$('#link');link.value=url.href;link.onclick=()=>link.select()
-   $('#copy').onclick=async e=>{
-     const b=e.currentTarget
-     try{await navigator.clipboard.writeText(link.value);b.textContent='已複製連結'}
-     catch{link.select();b.textContent='已選取連結，請手動複製'}
-   }
- }
- if(!account){
- const portable=new Blob([original.replace('<html lang=', '<html data-initial="'+code+'" lang=')],{type:'text/html;charset=utf-8'})
- const blob=URL.createObjectURL(portable)
- $('#portable').href=blob
- modal.addEventListener('close',()=>setTimeout(()=>URL.revokeObjectURL(blob),2000),{once:true})
- }else $('#portable').remove()
- try{
-   const data=await createCard(scene.photo(d,930,610),d)
-   card.src=data;card.hidden=false;wait.hidden=true;download.href=data;download.hidden=false
- }catch{wait.textContent=summary(d)}
-}
+$('#share').onclick=()=>sharePanel({
+ design:{...d},scene,open,modal,icon,
+ portable:!account&&!/^https?:$/.test(location.protocol)?original:null
+})
 showPage();render()
 all('.preset img').forEach((img,i)=>img.src=[p0,p1,p2,p3][i])

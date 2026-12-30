@@ -20,7 +20,7 @@ export async function createCard(src,d){
  ;['外殼','左鍵帽','右鍵帽'].forEach((part,i)=>{
     const x=180+300*i,v=d[['body','left','right'][i]]
     rect(x-38,677,76,76,38,v);g.strokeStyle='#0001';g.stroke()
-    text(part+' · '+col(v),x,807,28,650,'#252629','center')
+    text(col(v).startsWith('#') ? part : part+' · '+col(v),x,807,28,650,'#252629','center')
     text(v.toUpperCase(),x,850,23,550,muted,'center')
  })
  rect(54,904,852,2,1,'#e6e8ea')
