@@ -1,7 +1,7 @@
 # maker-studio
 AI-assisted parametric 3D design for 3D printing and fabrication
 
-## Maker Studio 0.3.0 · Core v1
+## Maker Studio 0.3.1 · Core v1
 
 在本機用繁中工作區建立與修改實體零件，透過結構化命令重播相同操作，可儲存參數專案並匯出 STEP、STL。**本軟體使用 [Open CASCADE Technology](https://github.com/Open-Cascade-SAS/OCCT) 的功能（瀏覽器 8.0.1、原生 8.0.2）**，詳細聲明見[授權與相依](docs/licenses.md)。
 

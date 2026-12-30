@@ -141,7 +141,7 @@ if __name__ == '__main__':
     operator = getpwuid(operator_uid).pw_name
     state = {p.name: p for p in map(Path, os.environ['STATE_DIRECTORY'].split(':'))}
     accounts = Accounts(verifier, state['maker-studio-login'], bootstrap_user=operator.encode())
-    shares = ShareStore(state['maker-studio-shares'])
+    shares = ShareStore.from_state(state['maker-studio-shares'])
     node = os.environ.get('MAKER_NODE')
     relay = Relay(credentials, node, user=operator) if node else None
     accounts.start_enrollment(Path(os.environ['RUNTIME_DIRECTORY'])/'enroll.sock', operator_uid)

@@ -1,6 +1,6 @@
 [project]
 name = "maker-studio"
-version = "0.3.0"
+version = "0.3.1"
 description = "Local parametric solid modeling for fabrication"
 requires-python = ">=3.12,<3.14"
 dependencies = [

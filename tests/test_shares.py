@@ -97,3 +97,20 @@ class ShareTests(unittest.TestCase):
             with patch('studio.shares.time.time', return_value=1000+DRAFT_TTL):
                 self.assertEqual(self.chunk(key,bytes(18))[0], 404)
                 self.assertEqual(self.create()[0], 201)
+
+    def test_dynamic_user_private_state(self):
+        link = self.folder / 'maker-studio-shares'
+        target = self.folder / 'private' / link.name
+        target.mkdir(parents=True, mode=0o700)
+        link.symlink_to('private/' + link.name)
+        self.assertEqual(ShareStore.from_state(link).path.parent, target)
+        target.chmod(0o750)
+        with self.assertRaises(ValueError):
+            ShareStore.from_state(link)
+        link.unlink()
+        link.symlink_to(self.folder)
+        with self.assertRaises(ValueError):
+            ShareStore.from_state(link)
+        link.unlink()
+        link.mkdir(mode=0o700)
+        self.assertEqual(ShareStore.from_state(link).path.parent, link)
