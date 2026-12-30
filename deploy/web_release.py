@@ -15,7 +15,7 @@ def digest(path):
         return hashlib.file_digest(f,'sha256').hexdigest()
 
 
-MODULES = ('__init__.py','assets.py','showcases.py','hosted.py','account.py','enroll.py','relay.py')
+MODULES = ('__init__.py','assets.py','showcases.py','shares.py','hosted.py','account.py','enroll.py','relay.py')
 
 
 def build(out):

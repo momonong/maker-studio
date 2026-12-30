@@ -92,12 +92,30 @@
 </main>
 <dialog id="showcaseDialog" aria-labelledby="showcaseTitle" aria-describedby="showcaseNote">
  <div class="row"><h2 id="showcaseTitle">展示與分享</h2><button class="close" type="button" title="關閉" data-icon="x"></button></div>
- <p id="showcaseNote">選擇公開範例，在新分頁體驗並分享不同設計。這不會上傳目前的 CAD 專案。</p>
- <div id="showcaseProjects" aria-live="polite"></div>
+ <section class="shareSection">
+  <h3 id="sharePart"></h3>
+  <p id="showcaseNote">建立連結時，只上傳移除實際尺寸的預覽網格與顏色，不含 CAD 原檔或參數。任何持有連結的人都能免登入查看、複製形狀、改色及轉分享。後續編輯不會更新此連結。</p>
+  <p id="shareLocal" hidden>這是本機網址，連結僅能在這台裝置上開啟。</p>
+  <button id="createShare" type="button" class="primary" data-icon="share" aria-describedby="showcaseNote" disabled>建立展示連結</button>
+  <div id="shareResult" hidden>
+   <input id="shareUrl" readonly aria-label="展示連結">
+   <button id="copyShare" type="button" class="outlined">複製連結</button>
+   <a id="openShare" target="_blank" rel="noopener noreferrer" data-icon="external">開啟展示</a>
+  </div>
+  <p id="shareStatus" role="status"></p>
+ </section>
+ <section class="shareSection">
+  <div class="row"><h3>已建立的連結</h3><button id="refreshShares" type="button">重新整理</button></div>
+  <div id="shareList" aria-live="polite"></div>
+ </section>
+ <section class="shareSection">
+  <h3>公開範例</h3>
+  <div id="showcaseProjects" aria-live="polite"></div>
+ </section>
 </dialog>
 <dialog id="computeDialog" aria-labelledby="computeTitle" aria-describedby="computeNote">
  <div class="row"><h2 id="computeTitle">運算位置</h2><button class="close" type="button" title="關閉" data-icon="x"></button></div>
- <p>本機使用 WebAssembly 在瀏覽器建模，不會傳送模型。</p>
+ <p>本機使用 WebAssembly 在瀏覽器建模。建立展示連結時才會上傳預覽網格與顏色。</p>
  <p id="computeNote">若裝置效能有限，可改用 CJScope。選擇後，<strong>目前模型與後續指令會經由 HP 傳送至 CJScope</strong>，直到切回本機或離開此頁。</p>
  <div class="row">
    <button id="selectLocal" class="outlined" autofocus>使用本機</button>

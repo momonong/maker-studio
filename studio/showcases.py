@@ -13,7 +13,7 @@ PROJECTS = {
 
 def routes():
     return {f'/showcase/{key}/': ROOT / 'showcase' / key / 'dist' / 'showcase' / key / 'index.html'
-            for key in PROJECTS}
+            for key in (*PROJECTS, 'model')}
 
 
 def catalog(available):
@@ -41,5 +41,7 @@ def presentations(public: Path | None = None):
         policy = ("default-src 'none'; script-src 'sha256-" + digest + "'; "
                   "style-src 'unsafe-inline'; img-src data: blob:; font-src data:; "
                   "connect-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
+        if slug == "model":
+            policy = policy.replace("connect-src 'none'", "connect-src 'self'")
         pages[url] = (html, policy)
     return pages

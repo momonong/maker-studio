@@ -5,7 +5,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
 NODE = ROOT / "node_modules"
 STATIC = {"/": WEB / "index.html"}
-for name in ("app.js", "i18n.js", "view.js", "style.css", "icons.svg"):
+for name in ("app.js", "share.js", "i18n.js", "view.js", "style.css", "icons.svg"):
     STATIC["/"+name] = WEB / name
 for name in ("three.module.js", "three.core.js"):
     STATIC["/"+name] = NODE / "three/build" / name

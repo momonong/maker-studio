@@ -1,7 +1,7 @@
 # maker-studio
 AI-assisted parametric 3D design for 3D printing and fabrication
 
-## Maker Studio 0.2.0 · Core v1
+## Maker Studio 0.3.0 · Core v1
 
 在本機用繁中工作區建立與修改實體零件，透過結構化命令重播相同操作，可儲存參數專案並匯出 STEP、STL。**本軟體使用 [Open CASCADE Technology](https://github.com/Open-Cascade-SAS/OCCT) 的功能（瀏覽器 8.0.1、原生 8.0.2）**，詳細聲明見[授權與相依](docs/licenses.md)。
 
@@ -11,11 +11,17 @@ AI-assisted parametric 3D design for 3D printing and fabrication
 
 [LeafClick 展示頁](https://maker.momonong.me/showcase/leafclick/) · [原始展示](https://leafclick-showcase.morrischen2-9.chatgpt.site/) · [整合說明](showcase/leafclick/INTEGRATION.md)
 
-在工作區選「展示與分享」再開啟 LeafClick。預設繁體中文，使用 EN／繁中按鈕切換，語言偏好保留在這個瀏覽器。訪客不需登入即可試配外殼、鍵帽與軸體，掃描 QR Code、複製連結或下載設計卡。分享的六項選擇都在網址片段內。收藏存在瀏覽器中，不會上傳正在編輯的 CAD 專案，也不會覆寫原始設計。目前只有 LeafClick 開放展示。
+1. 登入工作區，建立或開啟零件，等候「有效實體」。選「展示與分享」→「建立展示連結」後再複製網址。手機版的入口在下方工具列。
+2. 收件人免登入即可旋轉、試配色與材質、下載 PNG 設計卡、掃 QR Code，或傳回配色網址。預設繁中，可切換英文。原稿與原連結都不會隨之改變。
+3. 原作者可在「已建立的連結」撤銷展示，所有引用同一模型的配色也會失效。已載入或另存的副本無法收回。原稿有更新時請另建新連結。
+
+**公開範圍**　按下建立後，只上傳移除尺寸單位與絕對比例的三角網格和顏色。連結可轉傳，任何持有者都能複製形狀、推算相對尺寸。請勿分享機密外形。專案檔、參數、特徵歷史及帳號資訊都不放入展示。單件上限 12 MiB，詳見[分享契約](docs/sharing.md)。
+
+[LeafClick](https://maker.momonong.me/showcase/leafclick/) 保留獨立的鍵帽、外殼、軸體、按鍵與翻頁體驗。可由同一視窗開啟公開範例。收藏只存在這台裝置，六項選擇寫入網址片段。
 
 ### 在瀏覽器使用
 
-開啟 [Maker Studio](https://maker.momonong.me/)，以獨立帳密登入。[首次帳號設定與操作](docs/remote.md) · [圖示與標誌原稿](design/README.md)。HP 負責登入、網站資源與選用的運算轉送。預設由瀏覽器的 WebAssembly Worker 建模、修改、驗證和匯出，設計檔請下載到自己的裝置保存。本機模式須支援 WebGL 2、WebAssembly 和模組 Worker，初次開啟請等到「有效實體」。完成載入後可斷網編輯，重新整理需要連線。若已開著舊版，先下載設計再重新整理。
+開啟 [Maker Studio](https://maker.momonong.me/)，以獨立帳密登入。[首次帳號設定與操作](docs/remote.md) · [圖示與標誌原稿](design/README.md)。HP 負責登入、網站資源、展示快照與選用的運算轉送。預設由瀏覽器的 WebAssembly Worker 建模、修改、驗證和匯出，設計檔請下載到自己的裝置保存。本機模式須支援 WebGL 2、WebAssembly 和模組 Worker，初次開啟請等到「有效實體」。完成載入後可斷網編輯，重新整理需要連線。若已開著舊版，先下載設計再重新整理。
 
 [Maker Studio Core 與 CJScope 實測](docs/core.md) · [共用命令契約](maker_core/contract.json) · [瀏覽器驗收](evidence/core/hp-browser.json) · [原生與 WebAssembly 比對](evidence/core/parity.json)
 
@@ -48,7 +54,7 @@ AI-assisted parametric 3D design for 3D printing and fabrication
 ./start.sh
 ```
 
-展示範例需另外安裝及打包。修改展示頁後請重跑 build:showcase 並重新啟動本機編輯器。只使用編輯器與 CLI 時可省略 `--group bench`，並在 npm ci 加 `--omit=dev`。這會略過瀏覽器測試工具，仍保留 Replicad 和 WASM。工作區本身不需要 Node 常駐、資料庫、外部字型 CDN、模型權重或 API key。瀏覽器中文使用系統字型。
+兩個展示頁共用 LeafClick 的鎖定套件，需另外安裝及打包。修改展示頁後請重跑 build:showcase 並重新啟動本機編輯器。只使用編輯器與 CLI 時可省略 `--group bench`，並在 npm ci 加 `--omit=dev`。這會略過瀏覽器測試工具，仍保留 Replicad 和 WASM。本機分享使用 .local/shares 下的 SQLite，連結只適用本機。工作區不需要 Node 常駐、外部資料庫、外部字型 CDN、模型權重或 API key。瀏覽器中文使用系統字型。
 
 ### 第一個零件
 

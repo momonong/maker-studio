@@ -199,3 +199,31 @@ output:empty{display:none}
  #computeDialog .row:last-child{display:grid;grid-template-columns:1fr}
  #computeDialog button.primary{margin:0}
 }
+
+#showcaseDialog{max-width:min(94vw,530px);max-height:92dvh;overscroll-behavior:contain}
+#showcaseDialog[open]{grid-template-columns:minmax(0,1fr);grid-auto-rows:max-content}
+.shareSection{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.shareSection+.shareSection{border-top:1px solid var(--line);padding-top:12px}
+#sharePart{font-size:16px;color:var(--accent)}
+#shareLocal{font-weight:500}
+#showcaseDialog #createShare{height:40px;justify-self:start;margin:0}
+#shareResult{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#shareUrl{flex:1 1 180px;font:13px "IBM Plex Mono",monospace}
+#shareStatus:empty{display:none}
+#shareStatus:not(.error),#refreshShares,#shareResult a,#shareList a{color:var(--accent)}
+#shareResult a,#shareList a{display:inline-flex;align-items:center;text-underline-offset:3px;font-weight:500}
+#shareList{max-height:min(25dvh,190px);overflow:auto;color:var(--muted)}
+#shareList [data-id]{display:flex;align-items:center;flex-wrap:wrap;gap:0 8px;padding:4px 0}
+#shareList [data-id]+[data-id]{border-top:1px solid var(--line)}
+#shareList span{display:flex;align-items:center;gap:8px;margin-right:auto;font-size:13px}
+#shareList span::before{content:"";width:14px;height:14px;background:var(--color);border-radius:50%}
+#shareList .copyShare{color:var(--ink)}
+#shareList .revokeShare{color:var(--bad)}
+@media(max-width:860px){
+ #shareResult a,#shareList a{min-height:44px;padding:0 6px}
+}
+@media(max-width:500px){
+ #showcaseDialog{padding:16px}
+ #shareUrl,#shareList span{flex-basis:100%}
+ #showcaseDialog #createShare{justify-self:stretch}
+}

@@ -1,6 +1,6 @@
 {
   "name": "maker-studio",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "private": true,
   "dependencies": {
@@ -14,7 +14,7 @@
     "playwright-core": "1.66.1"
   },
   "scripts": {
-    "build:showcase": "npm --prefix showcase/leafclick run package",
+    "build:showcase": "npm --prefix showcase/leafclick run package && node showcase/model/build.mjs",
     "test:showcase": "npm --prefix showcase/leafclick test"
   }
 }

@@ -3,7 +3,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from threading import Lock
 
-from .assets import STATIC, MIME, policy
+from .assets import ROOT, STATIC, MIME, policy
+from .shares import MANAGE, MESH, ShareStore
 from .showcases import catalog as showcase_catalog, presentations
 
 LOCK = Lock()
@@ -13,7 +14,7 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass  # No request contents or user file names in the console.
 
-    def send(self, code, data, mime="application/json", *, csp=None):
+    def send(self, code, data, mime="application/json", *, csp=None, color=None):
         if not isinstance(data, bytes):
             data = json.dumps(data, allow_nan=False, ensure_ascii=False).encode()
         self.send_response(code)
@@ -23,13 +24,29 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Content-Security-Policy", csp or policy(self.path))
         self.send_header("Referrer-Policy", "no-referrer")
+        self.send_header("Cross-Origin-Resource-Policy", "same-origin")
+        if color:
+            self.send_header("X-Maker-Color", color)
         self.end_headers()
-        self.wfile.write(data)
+        if self.command != 'HEAD':
+            self.wfile.write(data)
 
     def local(self):
         host = self.headers.get("Host")
         return (host == f"127.0.0.1:{self.server.server_port}" and
                 self.headers.get("Origin", "http://"+host) == "http://"+host)
+
+    def share(self):
+        link = MANAGE.fullmatch(self.path)
+        if not self.local() or not link or (self.command != 'GET' and not self.headers.get('Origin')):
+            return self.send(403, {'error': '來源不符'})
+        if '/showcase/model/' not in self.server.shows:
+            return self.send(503, {'error': '請先打包展示頁'})
+        return self.send(*self.server.shares.manage(link.group(1), self.command,
+                         self.headers.get('X-Maker-Share'), self.headers.get_content_type(),
+                         self.headers.get('Content-Length', ''), self.headers.get('X-Offset', ''), self.rfile))
+
+    do_DELETE = share
 
     def do_GET(self):
         if not self.local():
@@ -37,6 +54,14 @@ class Handler(BaseHTTPRequestHandler):
         if self.path == "/showcases.json":
             return self.send(200, showcase_catalog(self.server.shows))
         route = self.path.partition("?")[0]
+        if MANAGE.fullmatch(route):
+            return self.share()
+        mesh = MESH.fullmatch(route)
+        if mesh and self.server.shares:
+            preview = self.server.shares.published(mesh.group(1))
+            if not preview:
+                return self.send(404, {'error': 'unavailable'})
+            return self.send(200, preview[1], 'application/octet-stream', color=preview[0])
         if route in self.server.shows:
             page, csp = self.server.shows[route]
             return self.send(200, page, "text/html; charset=utf-8", csp=csp)
@@ -47,7 +72,11 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(404, {"error": "找不到檔案"})
         self.send(200, path.read_bytes(), MIME[path.suffix])
 
+    do_HEAD = do_GET
+
     def do_POST(self):
+        if MANAGE.fullmatch(self.path):
+            return self.share()
         if not self.local() or self.path != "/commands":
             return self.send(403, {"error": "無法存取此位置"})
         if self.headers.get_content_type() != "application/json":
@@ -73,4 +102,5 @@ def server(port):
             raise FileNotFoundError(f"Missing {path.name}. Run npm ci first.")
     http = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     http.shows = presentations()
+    http.shares = ShareStore(ROOT / '.local/shares') if '/showcase/model/' in http.shows else None
     return http

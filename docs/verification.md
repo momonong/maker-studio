@@ -1,15 +1,16 @@
-## Maker Studio 0.2.0 本機驗證
+## Maker Studio 0.3.0 本機驗證
 
-先依 README 安裝工作區和展示範例、打包 LeafClick。下列指令使用測試帳號及隨機回環埠。測試輸出位於 .local/showcase，沒有讀取正式站帳號。
+先依 README 安裝工作區和展示範例、打包兩個展示頁。下列指令使用測試帳號及隨機回環埠。測試輸出位於 .local/showcase、.local/model-sharing 和 .local/remote/ui，沒有讀取正式站帳號。
 
 ```sh
 playbook-heavy run test -- npm run test:showcase
 playbook-heavy run test -- .venv/bin/python -B -m unittest discover -s tests
 playbook-heavy run browser -- env CHROME_PATH="$CHROME_PATH" node tests/showcase.mjs
+playbook-heavy run browser -- env CHROME_PATH="$CHROME_PATH" node tests/model-sharing.mjs
 playbook-heavy run browser -- env CHROME_PATH="$CHROME_PATH" node tests/remote-preview.mjs
 ```
 
-本機結果為 12 項 LeafClick 測試、32 項 Python 測試通過，另以 Chromium 151 驗證 320、390、768、1440 像素寬度。訪客可開啟舊格式、切換語言、收藏、改配色、翻頁、重分享和匯出 960 × 1080 PNG。關閉 WebGL 2 時改用固定視圖。登入測試涵蓋修改尺寸、切語言、另開展示頁、復原、遠端佇列模擬及 CAD 匯出。這些是本機證據，並未驗證實體行動裝置或硬體手感。
+本機結果為 12 項 LeafClick 測試、35 項 Python 測試通過，另以 Chromium 151 驗證 320、390、768、1440 像素寬度。訪客可開啟舊格式、切換語言、收藏、改配色、翻頁、重分享和匯出 960 × 1080 PNG。關閉 WebGL 2 時改用固定視圖。登入測試涵蓋修改尺寸、切語言、另開展示頁、復原、遠端佇列模擬及 CAD 匯出。另以五種零件經過實際 WebAssembly 建模，核對分段上傳的網格、獨立訪客開啟、配色回傳、剪貼簿、PNG、無 WebGL 顯示和撤銷。這些是本機證據，並未驗證實體行動裝置或硬體手感。
 
 # 驗證與重現 · 2026-12-29
 
