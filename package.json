@@ -1,9 +1,11 @@
 {
-  "name": "maker-studio",
+  "name": "maker-studio-leafclick",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
+    "package": "node build.mjs && node scripts/package-showcase.mjs",
     "test": "node build.mjs && node --test tests/*.test.js",
     "start": "node build.mjs && node server/run.mjs"
   },

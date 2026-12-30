@@ -1,21 +1,21 @@
 export const colors = {
-  '#9acfb9': '薄荷綠', '#f6f3e9': '奶油白', '#444752': '石墨黑', '#a6bbec': '霧藍',
-  '#bda9df': '薰衣草', '#f0b5be': '櫻花粉', '#ff9861': '杏桃橘', '#efc564': '蜂蜜黃',
-  '#6882a1': '深海藍', '#edddc7': '燕麥', '#95a2b3': '銀灰', '#d9d2f1':'紫丁香'
+  '#9acfb9': 'Mint', '#f6f3e9': 'Cream', '#444752': 'Graphite', '#a6bbec': 'Mist Blue',
+  '#bda9df': 'Lavender', '#f0b5be': 'Blush', '#ff9861': 'Apricot', '#efc564': 'Honey',
+  '#6882a1': 'Deep Blue', '#edddc7': 'Oat', '#95a2b3': 'Silver', '#d9d2f1':'Lilac'
 }
 export const presets = [
-  ['薄荷奶霜', '#9acfb9','#f6f3e9','#f6f3e9','clear'],
-  ['蜜桃蘇打', '#f0b5be','#f6f3e9','#ff9861','frost'],
-  ['暮色紫藤', '#bda9df','#d9d2f1','#f6f3e9','clear'],
-  ['琥珀黑糖', '#444752','#edddc7','#ff9861','clear']
+  ['Mint Cream', '#9acfb9','#f6f3e9','#f6f3e9','clear'],
+  ['Peach Soda', '#f0b5be','#f6f3e9','#ff9861','frost'],
+  ['Wisteria', '#bda9df','#d9d2f1','#f6f3e9','clear'],
+  ['Dark Amber', '#444752','#edddc7','#ff9861','clear']
 ].map(([name,body,left,right,finish])=>({name,design:{body,left,right,finish}}))
-export const finishes={clear:'透明 PC',frost:'霧面 PC',solid:'實色 ABS'}
-export const heights={normal:'標準軸',low:'矮軸'}
+export const finishes={clear:'Clear PC',frost:'Frosted PC',solid:'Solid ABS'}
+export const heights={normal:'Standard',low:'Low profile'}
 export const switches={
-  brown:{name:'茶軸',color:'#b27b58',text:'輕段落',hint:'按到中段有輕微回饋，適合想確認每次翻頁的人。'},
-  red:{name:'紅軸',color:'#e86661',text:'線性',hint:'一路滑順到底，適合連續翻頁。'},
-  blue:{name:'青軸',color:'#68a6dc',text:'有聲段落',hint:'段落明顯，觸發時會有清脆的喀噠聲。'},
-  silent:{name:'靜音紅軸',color:'#eb9cae',text:'低噪線性',hint:'減震結構能減輕觸底聲，適合睡前閱讀。'}
+  brown:{name:'Brown',color:'#b27b58',text:'Tactile',hint:'A gentle bump halfway down lets you feel each page turn.'},
+  red:{name:'Red',color:'#e86661',text:'Linear',hint:'Smooth all the way down for quick page turns.'},
+  blue:{name:'Blue',color:'#68a6dc',text:'Clicky',hint:'A distinct bump and a crisp click mark each press.'},
+  silent:{name:'Silent Red',color:'#eb9cae',text:'Quiet linear',hint:'Dampers soften the sound at the bottom of each press for quiet bedtime reading.'}
 }
 export const defaults={...presets[0].design,height:'normal',switch:'brown'}
 export function parseHex(value){
@@ -34,4 +34,4 @@ export function decode(code){
   return {body:'#'+body,left:'#'+left,right:'#'+right,finish,height,switch:sw}
 }
 export const col=c=>colors[c]||c.toUpperCase()
-export const summary=d=>[col(d.body)+'外殼',finishes[d.finish],col(d.left)+'／'+col(d.right)+'鍵帽',heights[d.height],switches[d.switch].name].join(' · ')
+export const summary=d=>[col(d.body)+' case',finishes[d.finish],col(d.left)+' / '+col(d.right)+' keys',heights[d.height],switches[d.switch].name].join(' · ')

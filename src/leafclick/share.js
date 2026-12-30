@@ -7,8 +7,8 @@ export const showcasePath = '/showcase/leafclick/'
 export function shareURL(design=defaults) {
   const {body,left,right,finish,height,switch:sw}={...defaults,...design}
   const selected={body:parseHex(body),left:parseHex(left),right:parseHex(right),finish,height,switch:sw}
-  if(Object.values(selected).some(v=>typeof v!=='string'))throw new TypeError('請檢查色號與配件選項')
+  if(Object.values(selected).some(v=>typeof v!=='string'))throw new TypeError('Check the color codes and part options.')
   const code=encode(selected)
-  if(!decode(code))throw new TypeError('不支援的配件組合')
+  if(!decode(code))throw new TypeError('Unsupported combination of parts.')
   return publicShowcase+'#leaf='+code
 }

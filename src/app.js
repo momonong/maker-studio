@@ -29,7 +29,7 @@ const storageKey='maker-studio.leafclick.v1.'+(publicView?'showcase':account||'l
 if(account){
   const form=document.createElement('form')
   form.action='/logout';form.method='post'
-  form.innerHTML='<button class="text">登出</button>'
+  form.innerHTML='<button class="text">Sign out</button>'
   $('.under').append(form)
   addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
 }
@@ -37,14 +37,14 @@ let saved=[]
 try{saved=JSON.parse(localStorage.getItem(storageKey)||'[]').filter(v=>decode(v)).slice(0,24)}catch{}
 const readHash=()=>decode(new URLSearchParams(location.hash.slice(1)).get('leaf'))
 let d=readHash()||{...defaults},part='body',audio=true,page=6,upTimer,held
-const pages=['天還沒亮，我沿著堤防走去海邊。','早餐店的鐵門才拉到一半。','一隻白貓坐在漁網上，等船回來。','浪聲蓋過了遠處的機車聲。','雲散開了，海面多出一條銀線。','第一束陽光落在舊燈塔上。','我在口袋裡摸到昨天的車票。','背面有人畫了一艘小小的帆船。','港口的船一艘接一艘回來了。','白貓伸了個懶腰，跳下漁網。','我把車票夾回書裡，往家走去。','明天，也從這一頁開始。']
+const pages=['Before dawn, I walked along the seawall.','The breakfast shop’s shutter was halfway up.','A white cat sat on a fishing net, waiting for the boats.','The waves drowned out a distant scooter.','The clouds parted. A silver line traced the sea.','The first sunlight fell on the old lighthouse.','I found yesterday’s ticket in my pocket.','Someone had drawn a tiny sailboat on the back.','One by one, the boats slipped back into port.','The cat stretched and hopped off the net.','I tucked the ticket back in my book and headed home.','Tomorrow I’ll start on this page again.']
 function showPage(){
  $('#page').textContent=String(page).padStart(2,'0')
  $('#line').textContent=pages[page-1]
 }
 function turn(key){
  const next=page+(key==='right'?1:-1)
- if(next<1||next>pages.length){toast(next<1?'已經是第一頁':'已經是最後一頁');return}
+ if(next<1||next>pages.length){toast(next<1?'You’re on the first page.':'You’re on the last page.');return}
  page=next;showPage()
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
    $('#page').animate([{opacity:.1,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:220})
@@ -81,10 +81,10 @@ $('#expand').onclick=()=>{
  document.body.classList.toggle('expanded',on)
  for(const el of [$('header'),$('.config'),$('.ideas')])el.inert=on
  $('#expand').innerHTML=icon(on?'Minimize':'Maximize')
- label($('#expand'),on?'縮小預覽':'放大預覽')
+ label($('#expand'),on?'Collapse preview':'Expand preview')
 }
 all('[data-press]').forEach(b=>b.onclick=()=>demo(b.dataset.press,true))
-$('#book').onclick=()=>{$('#sample').hidden=!$('#sample').hidden;label($('#book'),$('#sample').hidden?'開啟試讀頁':'收起試讀頁')}
+$('#book').onclick=()=>{$('#sample').hidden=!$('#sample').hidden;label($('#book'),$('#sample').hidden?'Show sample page':'Hide sample page')}
 $('#closeBook').onclick=()=>$('#book').click()
 addEventListener('keydown',e=>{
  if($('#modal').open||e.ctrlKey||e.altKey||e.metaKey||e.target.tagName==='INPUT')return
@@ -95,15 +95,15 @@ addEventListener('keydown',e=>{
 })
 $('#sound').onclick=()=>{
  audio=!audio;pressed($('#sound'),audio)
- $('#sound').innerHTML=icon(audio?'Volume2':'VolumeX',17)+'模擬音效'
+ $('#sound').innerHTML=icon(audio?'Volume2':'VolumeX',17)+'Sound'
  if(audio){warmAudio();demo('right')}
 }
-const partNames={body:'外殼',left:'左鍵帽',right:'右鍵帽'}
+const partNames={body:'Case',left:'Left key',right:'Right key'}
 const swatches=Object.keys(colors).slice(0,8)
 const html=(values,make)=>Object.entries(values).map(([k,v])=>make(k,v)).join('')
 $('#parts').innerHTML=html(partNames,(k,v)=>`<button data-part="${k}"><i></i>${v}</button>`)
 $('#palette').innerHTML=swatches.map(c=>`<button class="swatch" aria-label="${col(c)}" title="${col(c)}" style="--sw:${c}" data-color="${c}"></button>`).join('')+
- `<label class="wheel" title="自訂顏色">${icon('Plus',16)}<input type="color" aria-label="自訂顏色" id="custom"></label>`
+ `<label class="wheel" title="Custom color">${icon('Plus',16)}<input type="color" aria-label="Custom color" id="custom"></label>`
 function options(key,values,make){
  $('#'+key).innerHTML=html(values,(k,v)=>`<button class="option" data-field="${key}" data-value="${k}">${make(k,v)}</button>`)
 }
@@ -119,7 +119,7 @@ function hexError(invalid){
 }
 function syncHex(){
  hex.value=d[part].toUpperCase()
- hex.setAttribute('aria-label',partNames[part]+' HEX 色號')
+ hex.setAttribute('aria-label',partNames[part]+' hex color')
  hexError(false)
 }
 // Keep unfinished edits in the field, outside the saved and shared design.
@@ -134,13 +134,13 @@ hex.onkeydown=e=>{
 }
 hex.onblur=()=>{
  const color=parseHex(hex.value)
- if(!color)toast('請輸入 3 或 6 位 HEX 色號，例如 #ABC 或 #9ACFB9')
+ if(!color)toast('Use 3 or 6 hex digits, like #ABC or #9ACFB9.')
  if(color&&color!==d[part])change({[part]:color})
  else syncHex()
 }
 function palette(){
  const c=d[part],other=!swatches.includes(c)
- $('#colorLabel').textContent=colors[c]||'自訂'
+ $('#colorLabel').textContent=colors[c]||'Custom'
  syncHex()
  all('[data-part]').forEach(b=>{pressed(b,b.dataset.part===part);b.style.setProperty('--dot',d[b.dataset.part])})
  all('[data-color]').forEach(b=>{
@@ -155,7 +155,7 @@ function palette(){
 const fav=$('#favorite')
 function updateFav(){
  const has=saved.includes(encode(d))
- pressed(fav,has);label(fav,has?'取消收藏':'加入收藏')
+ pressed(fav,has);label(fav,has?'Remove from favorites':'Add to favorites')
  $('#count').textContent=saved.length;$('#count').hidden=saved.length===0
 }
 function render(){
@@ -163,7 +163,7 @@ function render(){
  document.documentElement.style.setProperty('--body',d.body)
  all('[data-field]').forEach(b=>pressed(b,d[b.dataset.field]===b.dataset.value))
  all('.preset').forEach((b,i)=>pressed(b,Object.entries(presets[i].design).every(([k,v])=>d[k]===v)))
- $('#spec').textContent=d.height==='normal'?'標準 MX 相容鍵帽 · 1U':'需搭配同系列矮軸鍵帽'
+ $('#spec').textContent=d.height==='normal'?'1U MX keycaps':'Matching low-profile caps'
 }
 function change(patch,write=true){
  d={...d,...patch};render()
@@ -179,7 +179,7 @@ all('[data-field]').forEach(b=>b.onclick=()=>{
  if(field!=='finish')demo('right')
 })
 all('.preset').forEach((b,i)=>b.onclick=()=>{part='body';change(presets[i].design)})
-$('#reset').onclick=()=>{part='body';change(defaults);resetView();page=6;showPage();toast('已還原薄荷奶霜')}
+$('#reset').onclick=()=>{part='body';change(defaults);resetView();page=6;showPage();toast('Reset to Mint Cream')}
 $('#shuffle').onclick=()=>{
  const order=[...swatches]
  const take=()=>order.splice(Math.floor(Math.random()*order.length),1)[0]
@@ -193,9 +193,9 @@ function open(title,body){
 $('#close').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal)modal.close()}
 const help={
- finish:['外殼材質','透明 PC 能看到內部零件，霧面 PC 讓輪廓更柔和。實色 ABS 會把電路藏在外殼裡。','這是材質外觀預覽。實品的透光度會隨壁厚、表面處理和製程改變。'],
- height:['軸體高度','標準軸可以搭配常見的 1U MX 素面鍵帽。矮軸能降低翻頁器的高度，需改用相容的定位板、外殼和鍵帽。','這是外形比較模型。購買前請核對軸心、鍵帽和開孔尺寸。'],
- switch:['軸體手感',...Object.values(switches).map(v=>v.name+'　'+v.hint),'切換軸體可試聽合成音效。實體阻力和音量會因品牌、鍵帽及殼體而異。']
+ finish:['Case material','Clear polycarbonate (PC) shows the parts inside. Frosted PC softens their outlines. Solid ABS hides the circuitry.','This preview is approximate. Wall thickness, surface finish and manufacturing all affect how much light passes through.'],
+ height:['Switch height','Standard switches fit common blank 1U MX keycaps. Low-profile switches make the device slimmer and need a matching plate, case and keycaps.','Use the preview to compare shapes. Check the stem, keycap and cutout dimensions before buying parts.'],
+ switch:['Switch feel',...Object.values(switches).map(v=>v.name+' · '+v.hint),'Select a switch to hear a simulated keypress. Actual feel and volume vary by brand, keycaps and case.']
 }
 all('[data-help]').forEach(b=>b.onclick=()=>{
  const [title,...lines]=help[b.dataset.help];open(title,lines.map(t=>'<p>'+t+'</p>').join(''))
@@ -206,15 +206,15 @@ function save(next){
 }
 fav.onclick=()=>{
  const code=encode(d),has=saved.includes(code)
- if(!has&&saved.length>=24)return toast('已收藏 24 組，請先移除一組')
+ if(!has&&saved.length>=24)return toast('You have 24 favorites. Remove one to save another.')
  const ok=save(has?saved.filter(v=>v!==code):[code,...saved])
- toast(!ok?'無法寫入本機，僅本次保留':has?'已取消收藏':'已存入我的收藏')
+ toast(!ok?'Storage unavailable. Changes last only for this session.':has?'Removed from favorites':'Added to favorites')
 }
 $('#library').onclick=()=>{
- open('我的收藏',saved.length?'<small>收藏保存在這個瀏覽器。選取一組即可套用。</small>':'<p>點 LeafClick 旁的愛心，把喜歡的搭配存到這裡。</p>')
+ open('Favorites',saved.length?'<small>Favorites are saved in this browser. Select a design to use it.</small>':'<p>Tap the heart next to LeafClick to save a design here.</p>')
  saved.forEach(code=>{
    const item=decode(code),row=document.createElement('div');row.className='saved'
-   row.innerHTML=`<button><img alt="">${summary(item)}</button><button aria-label="移除這組收藏">${icon('Trash2')}</button>`
+   row.innerHTML=`<button><img alt="">${summary(item)}</button><button aria-label="Remove from favorites">${icon('Trash2')}</button>`
    row.querySelector('img').src=scene.thumbnail(item,185,125)
    row.firstChild.onclick=()=>{change(item);modal.close()}
    row.lastChild.onclick=()=>{save(saved.filter(v=>v!==code));$('#library').click()}

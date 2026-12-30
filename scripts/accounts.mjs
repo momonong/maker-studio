@@ -13,7 +13,7 @@ const usage = [
 
 async function hiddenPassword() {
   if (!process.stdin.isTTY || !process.stderr.isTTY) {
-    throw new Error('請使用互動式終端機，或以 --password-stdin 透過管線提供一行密碼。');
+    throw new Error('Use an interactive terminal or pipe a single line to --password-stdin.');
   }
   // Keep readline in raw mode while silently discarding its echo and redraws.
   const sink = new Writable({ write(_chunk, _encoding, next) { next(); } });
@@ -24,12 +24,12 @@ async function hiddenPassword() {
     process.stderr.write(message);
     const { value, done } = await lines.next();
     process.stderr.write('\n');
-    if (done) throw new Error('已取消。');
+    if (done) throw new Error('Canceled.');
     return value;
   }
   try {
-    const first = await prompt('請輸入新密碼（12–256 字元） › ');
-    if (first !== await prompt('請再輸入一次 › ')) throw new Error('兩次密碼不同。');
+    const first = await prompt('New password (12–256 characters) › ');
+    if (first !== await prompt('Confirm new password › ')) throw new Error('Passwords do not match.');
     return first;
   } finally {
     rl.close();
@@ -37,12 +37,12 @@ async function hiddenPassword() {
 }
 
 async function pipedPassword() {
-  if (process.stdin.isTTY) throw new Error('--password-stdin 僅接受管線或重新導向輸入。');
+  if (process.stdin.isTTY) throw new Error('Use --password-stdin only with piped or redirected input.');
   let input = '';
   process.stdin.setEncoding('utf8');
   for await (const chunk of process.stdin) {
     input += chunk;
-    if (input.length > 514) throw new Error('密碼太長。');
+    if (input.length > 514) throw new Error('Password is too long.');
   }
   return input.replace(/\r?\n$/, '');
 }
@@ -51,7 +51,7 @@ async function main(args) {
   const [action, name, option] = args;
   if (args.length === 1 && action === 'list') {
     const rows = await listAccounts();
-    if (!rows.length) console.log('尚無帳號。');
+    if (!rows.length) console.log('No accounts yet.');
     for (const row of rows) console.log(row.username + '\t' + (row.enabled ? 'enabled' : 'disabled'));
     return;
   }
@@ -61,14 +61,15 @@ async function main(args) {
     throw new Error(usage);
   }
   const username = normalizeUsername(name);
-  if (!username) throw new Error('請輸入一般電子郵件，或 1–32 字元的帳號（英數開頭，可含 . _ -）。');
+  if (!username) throw new Error('Enter an email address or a username of 1–32 characters. Start with a letter or number. You can also use periods, underscores and hyphens.');
   let password;
   if (needsPassword) password = await (option ? pipedPassword() : hiddenPassword());
   await changeAccount(action, username, password);
-  console.log('已完成 ' + action + ' ' + username);
+  const message = { add: 'Created account', passwd: 'Changed password for', disable: 'Disabled account', enable: 'Enabled account' };
+  console.log(message[action], username);
 }
 
 main(process.argv.slice(2)).catch(error => {
-  console.error(error.code ? '帳號資料存取失敗（' + error.code + '）。' : error.message);
+  console.error(error.code ? 'Could not access account data (' + error.code + ').' : error.message);
   process.exitCode = 1;
 });

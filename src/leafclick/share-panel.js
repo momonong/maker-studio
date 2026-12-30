@@ -18,24 +18,24 @@ export function qrCanvas(canvas,url){
 export async function sharePanel({design,scene,open,modal,icon,portable}){
   const code=encode(design),url=shareURL(design)
   const native=!!navigator.share
-  open('展示與分享',`
+  open('Show & Share',`
     <div class="previewLine">
-      <div class="projectPreview"><img id="modelShot" alt="這次的翻頁器搭配"><strong>LeafClick</strong></div>
-      <canvas id="shareQR" role="img" aria-label="掃描 QR Code 開啟此搭配"></canvas>
+      <div class="projectPreview"><img id="modelShot" alt="Your LeafClick design"><strong>LeafClick</strong></div>
+      <canvas id="shareQR" role="img" aria-label="Scan the QR code to open this design"></canvas>
     </div>
-    <div class="shareText"><p>掃碼或傳連結，免登入就能試搭。</p>
-    <small>對方可以調整顏色與軸體，原設計會保留。</small></div>
-    <input id="link" readonly aria-label="展示連結">
+    <div class="shareText"><p>Scan the code or share the link.</p>
+    <small>Anyone with the link can try colors and switches without signing in or changing your design.</small></div>
+    <input id="link" readonly aria-label="Design link">
     <div class="shareActions">
-      <button class="strong" id="copy">${icon('Copy',17)}複製連結</button>
-      ${native?'<button id="nativeShare" class="strong">'+icon('Share2',17)+'分享</button>':''}
+      <button class="strong" id="copy">${icon('Copy',17)}Copy link</button>
+      ${native?'<button id="nativeShare" class="strong">'+icon('Share2',17)+'Share</button>':''}
     </div>
     <div class="moreActions">
-      <a id="visit" target="_blank" rel="noopener noreferrer">${icon('Box',17)}開啟展示頁</a>
-      <a id="download" download="LeafClick-${code}.png" hidden>${icon('Download',17)}下載設計卡</a>
+      <a id="visit" target="_blank" rel="noopener noreferrer">${icon('Box',17)}View design</a>
+      <a id="download" download="LeafClick-${code}.png" hidden>${icon('Download',17)}Download card</a>
     </div>
     <small id="result" role="status" hidden></small>
-    ${portable?'<a id="portable" download="LeafClick-'+code+'.html">另存互動網頁</a>':''}
+    ${portable?'<a id="portable" download="LeafClick-'+code+'.html">Save interactive page</a>':''}
   `)
   const get=id=>modal.querySelector('#'+id)
   const link=get('link'),download=get('download'),result=get('result')
@@ -44,12 +44,12 @@ export async function sharePanel({design,scene,open,modal,icon,portable}){
   get('visit').href=url
   get('copy').onclick=async e=>{
     const b=e.currentTarget
-    try{await navigator.clipboard.writeText(url);b.innerHTML=icon('Check',16)+'已複製連結'}
-    catch{link.focus();link.select();message('已選取連結，請使用瀏覽器的複製功能。')}
+    try{await navigator.clipboard.writeText(url);b.innerHTML=icon('Check',16)+'Link copied'}
+    catch{link.focus();link.select();message('Link selected. Use your browser’s Copy command.')}
   }
   if(native)get('nativeShare').onclick=async()=>{
-    try{await navigator.share({title:'LeafClick · Maker Studio',text:'來試試看這組翻頁器配色！',url})}
-    catch(e){if(e.name!=='AbortError')message('無法開啟分享選單，請改用複製連結。')}
+    try{await navigator.share({title:'LeafClick · Maker Studio',text:'Try my LeafClick page turner design!',url})}
+    catch(e){if(e.name!=='AbortError')message('Couldn’t open the share menu. Try copying the link.')}
   }
   if(portable){
     const file=portable.replace('<html ', '<html data-initial="'+code+'" ')
@@ -63,5 +63,5 @@ export async function sharePanel({design,scene,open,modal,icon,portable}){
   try{
     download.href=await createCard(image,design)
     download.hidden=false
-  }catch{message('這個瀏覽器無法輸出設計卡，仍可複製展示連結。')}
+  }catch{message('This browser can’t export the card. You can still copy the link.')}
 }

@@ -142,6 +142,7 @@ nav{gap:14px}.strong{padding:0 14px;height:39px}main{display:flex;flex-direction
 }
 @media(max-width:550px){
 .bar,main{width:92%}
+.title>div:first-child{display:block}.subtitle{margin-top:3px;letter-spacing:0}
 #library span{display:none}#library{gap:3px}.logo{font-size:1.1rem}.strong{font-size:.875rem;height:37px;gap:6px;padding:0 11px}
 main{margin-top:6px;gap:15px}.workspace{height:clamp(257px,36svh,340px)}
 .tools,.stageFoot{left:10px;right:10px}.floating{gap:5px}.views button{padding:0 9px;font-size:.8125rem}
@@ -150,7 +151,12 @@ main{margin-top:6px;gap:15px}.workspace{height:clamp(257px,36svh,340px)}
 .config{gap:18px}#palette{gap:4px}.heart{height:38px;width:38px}
 #presets{gap:6px}.preset img{height:15vw}.preset{gap:3px}.under{font-size:.83rem}
 }
-@media(max-width:368px){.hint svg,.ball,#count{display:none}.views button{padding:0 7px}.logo{font-size:1rem}.logo svg{width:24px}#switch .option{gap:6px;padding:0 9px}nav{gap:10px}}
+@media(max-width:380px){
+ .hint svg,.ball,#count,#share svg{display:none}
+ .views button{padding:0 7px}.logo{font-size:1rem}.logo svg{width:24px}
+ #switch .option{gap:6px;padding:0 9px}nav{gap:10px}
+ .preset{font-size:.74rem}#height .option{gap:5px;font-size:.875rem}
+}
 @media(max-height:560px) and (max-width:900px){.workspace{position:relative}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media(max-width:550px){#tips{max-width:132px;line-height:1.45;text-wrap:balance}.hint{gap:4px}.under:has(form){display:grid;grid-template-columns:1fr auto auto}.under:has(form) #spec{font-size:.77rem}.under form{border-left:1px solid var(--line);padding-left:9px}}
@@ -170,4 +176,4 @@ main{margin-top:6px;gap:15px}.workspace{height:clamp(257px,36svh,340px)}
 #content .moreActions a:hover,#content #portable:hover{background:#e9eaec}
 #modal:has(#shareQR){width:min(445px,94%);max-height:92dvh}
 @media(max-width:480px){#modal:has(#shareQR) .modalInner{padding:20px}#modal:has(#shareQR) #content{gap:12px}#share{font-size:.86rem;gap:5px;padding:0 10px}}
-@media(max-width:365px){.logo{letter-spacing:-.8px}#share svg{display:none}#share{font-size:.8125rem}.shareActions .strong{padding:0 8px}.bar nav{gap:8px}}
+@media(max-width:365px){.logo{letter-spacing:-.8px}#share{font-size:.8125rem}.shareActions .strong{padding:0 8px}.bar nav{gap:8px}}

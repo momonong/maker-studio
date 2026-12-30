@@ -41,15 +41,15 @@ async function load() {
     data = JSON.parse(await readFile(file, 'utf8'));
   } catch (error) {
     if (error.code === 'ENOENT') return [];
-    throw new Error('無法讀取帳號資料，請檢查檔案格式或權限。');
+    throw new Error('Could not read the account data. Check the file format and permissions.');
   }
   const names = new Set();
-  if (data?.format !== 1 || !Array.isArray(data.accounts)) throw new Error('不支援的帳號資料格式。');
+  if (data?.format !== 1 || !Array.isArray(data.accounts)) throw new Error('Unsupported account data format.');
   for (const row of data.accounts) {
     if (!row?.username || normalizeUsername(row.username) !== row.username || names.has(row.username)
         || typeof row.enabled !== 'boolean' || !/^[0-9a-f]{32}$/.test(row.salt)
         || !/^[0-9a-f]{32}$/.test(row.version) || !/^[0-9a-f]{64}$/.test(row.hash)) {
-      throw new Error('帳號資料損毀，已停止操作。');
+      throw new Error('The account data is corrupted. No changes were made.');
     }
     names.add(row.username);
   }
@@ -96,31 +96,31 @@ async function save(accounts) {
 // Only the CLI calls this function. Never accept an action from an HTTP request.
 export async function changeAccount(action, username, password) {
   const id = normalizeUsername(username);
-  if (!id || !['add', 'passwd', 'disable', 'enable'].includes(action)) throw new Error('帳號或操作不正確。');
+  if (!id || !['add', 'passwd', 'disable', 'enable'].includes(action)) throw new Error('Invalid username or action.');
   let credentials;
   if (action === 'add' || action === 'passwd') {
-    if (!validPassword(password)) throw new Error('密碼須為 12–256 個字元，不含換行或空字元。');
+    if (!validPassword(password)) throw new Error('Use 12–256 characters with no line breaks or null characters.');
     const salt = token();
     credentials = { salt, hash: (await passwordKey(password, salt)).toString('hex') };
   }
   await mkdir(dir, { recursive: true, mode: 0o700 });
   const stat = await lstat(dir);
-  if (!stat.isDirectory()) throw new Error('請使用獨立的帳號資料目錄。');
-  if (process.platform !== 'win32' && (stat.mode & 0o077)) throw new Error('請使用權限為 0700 的專用帳號資料夾。');
+  if (!stat.isDirectory()) throw new Error('Use a dedicated directory for account data.');
+  if (process.platform !== 'win32' && (stat.mode & 0o077)) throw new Error('Set the permissions on the account data directory to 0700.');
   // Serialize writers. Readers see either complete snapshot via rename.
   const lock = file + '.lock';
   const guard = await open(lock, 'wx', 0o600).catch(error => {
-    if (error.code === 'EEXIST') throw new Error('帳號資料已鎖定，請稍後再試。');
+    if (error.code === 'EEXIST') throw new Error('Account data is locked. Try again later.');
     throw error;
   });
   try {
     const rows = await load();
     const row = rows.find(entry => entry.username === id);
     if (action === 'add') {
-      if (row) throw new Error('帳號已存在。');
+      if (row) throw new Error('That account already exists.');
       rows.push({ username: id, enabled: true, version: token(), ...credentials });
     } else {
-      if (!row) throw new Error('找不到帳號。');
+      if (!row) throw new Error('Account not found.');
       if (action === 'passwd') Object.assign(row, credentials);
       else {
         const enabled = action === 'enable';

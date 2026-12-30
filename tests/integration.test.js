@@ -9,6 +9,8 @@ test('host can pass a partial palette to the standalone showcase',async()=>{
   assert.equal(url,publicShowcase+'#leaf=123456-ffffee-ff9861-clear-low-silent')
   const view=await readFile(new URL('../dist'+showcasePath+'index.html',import.meta.url),'utf8')
   assert.match(view,/<html data-showcase="leafclick"/)
+  assert.match(view,/lang="en"/)
+  assert.match(view,/Show &amp; Share/)
   assert.match(view,/id="hex"/)
   assert.ok(view.includes(publicShowcase))
 })

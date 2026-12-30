@@ -61,7 +61,7 @@ export function studio({secure=false,publicOrigin='',showcaseOnly=false}={}){
      const design=/^leaf=[a-z0-9-]{1,55}$/.test(hash)?hash:''
      const buckets=['all','user:'+(normalizeUsername(username)||'?')]
      if(checks>=2||buckets.some((b,i)=>failures.get(b)?.n>=(i?6:30))){
-       res.setHeader('retry-after','60');return error(429,'嘗試次數過多，請稍後再試。',design)
+       res.setHeader('retry-after','60');return error(429,'Too many sign-in attempts. Try again in a minute.',design)
      }
      for(const b of buckets){
        const f=failures.get(b)||{until:now+60000,n:0}
@@ -70,7 +70,7 @@ export function studio({secure=false,publicOrigin='',showcaseOnly=false}={}){
      checks++
      let user
      try{user=await authenticate(username,form.get('password')||'')}finally{checks--}
-     if(!user)return error(401,'帳號或密碼不正確，或帳號已停用。',design)
+     if(!user)return error(401,'Incorrect username or password, or the account is disabled.',design)
      failures.delete(buckets[1])
      sessions.delete(id)
      const token=randomBytes(32).toString('hex')
@@ -78,7 +78,7 @@ export function studio({secure=false,publicOrigin='',showcaseOnly=false}={}){
      sessions.set(token,{...user,until:Date.now()+expires*1000})
      res.setHeader('set-cookie',setCookie(token,expires))
      return redirect(design?'/#'+design:'/')
-   }catch{return end(500,'工作台暫時無法使用。')}
+   }catch{return end(500,'Maker Studio is temporarily unavailable.')}
  })
  server.setOrigin=url=>{publicOrigin=new URL(url).origin}
  return server

@@ -3,10 +3,10 @@
 import {shareURL,showcasePath} from './leafclick/share.js'
 export {shareURL,showcasePath}
 export function configureLeafClickLink(anchor,selection) {
-  if(!(anchor instanceof HTMLAnchorElement))throw new TypeError('需要一個連結元素')
+  if(!(anchor instanceof HTMLAnchorElement))throw new TypeError('Expected an anchor element')
   anchor.href=shareURL(selection)
   anchor.rel='noopener noreferrer'
   anchor.target='_blank'
-  if(!anchor.textContent.trim())anchor.textContent='展示與分享'
+  if(!anchor.textContent.trim())anchor.textContent='Show & Share'
   return anchor
 }
