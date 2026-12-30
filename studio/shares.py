@@ -17,6 +17,15 @@ DRAFT_TTL = 1800
 
 
 class ShareStore:
+    @classmethod
+    def from_state(cls, folder: Path):
+        """DynamicUser exposes the state through a link into the private subtree."""
+        resolved = folder.resolve(strict=True)
+        if folder.name != 'maker-studio-shares' or resolved not in (
+                folder, folder.parent / 'private' / folder.name):
+            raise ValueError("Unexpected share state directory")
+        return cls(resolved)
+
     def __init__(self, folder: Path):
         folder.mkdir(mode=0o700, parents=True, exist_ok=True)
         if folder.is_symlink() or folder.stat().st_mode & 0o077:
