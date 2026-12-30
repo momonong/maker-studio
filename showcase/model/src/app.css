@@ -1,0 +1,48 @@
+/* Loaded after the LeafClick presentation styles. */
+#status {
+  text-align:center;
+  margin:20svh auto;
+  width:min(90%,420px);
+  line-height:1.65;
+}
+#status svg {width:42px;height:42px;color:var(--accent)}
+#status h1 {font-size:1.65rem;letter-spacing:-.02em;margin:14px 0 8px}
+#status p {color:var(--muted);margin-bottom:20px}
+#zoom {
+  display:flex;
+  align-items:center;
+  padding:4px;
+  border-radius:30px;
+  background:#fffffff0;
+  box-shadow:0 1px 4px #2226320c,0 0 0 1px #14193206;
+}
+#zoom button {width:34px;height:34px;border-radius:17px}
+#zoom button:hover {background:var(--soft)}
+#zoom #scale {width:56px;font-variant-numeric:tabular-nums;font-size:.875rem}
+.ball.metal {
+  background-image:linear-gradient(156deg,#0004,#fff8 20%,#fff2 30%,#12162566 51%,#fff7 70%,#15233361);
+}
+#palette {margin-top:23px}
+#palette svg {pointer-events:none}
+.preset canvas {width:100%;aspect-ratio:1.25;display:block;margin:4px 0}
+.preset span {max-width:100%;font-size:clamp(.7rem,1vw,.9rem);overflow:hidden;text-overflow:ellipsis}
+.preset[aria-pressed=true]:after {top:5px;right:5px;width:16px;height:16px;font-size:10px}
+#modelShot {width:100%}
+#link {text-overflow:ellipsis}
+#viewer canvas {filter:drop-shadow(0 12px 14px #27374621)}
+:lang(zh-Hant) h1 {letter-spacing:0}
+@media(min-width:901px) {
+  main {grid-template-rows:minmax(clamp(490px,66svh,700px),auto)}
+  .config {grid-row:1;gap:clamp(20px,3svh,35px)}
+  .under {margin-top:auto}
+  #presets {gap:9px}
+}
+@media(max-width:900px) {
+  #zoom {padding:2px}
+  #zoom button {height:32px;width:31px}
+  .preset span {font-size:.82rem}
+}
+@media(max-width:380px) {
+  #zoom #scale {width:46px;font-size:.78rem}
+  .preset span {font-size:.72rem}
+}

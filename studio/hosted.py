@@ -9,6 +9,7 @@ from secrets import compare_digest
 from wsgiref.util import FileWrapper
 
 from .assets import CSP, MIME, STATIC, policy
+from .shares import MANAGE, MESH, ShareStore
 from .showcases import catalog as showcase_catalog, presentations
 
 HOST = 'maker.momonong.me'
@@ -21,7 +22,7 @@ SECURITY = [
 ]
 
 
-def application(verifier, public=None, *, accounts=None, relay=None):
+def application(verifier, public=None, *, accounts=None, relay=None, shares=None):
     """Static builds can still run with only a high-entropy bootstrap verifier."""
     if len(verifier) != 32:
         raise ValueError('Missing verifier')
@@ -62,10 +63,26 @@ def application(verifier, public=None, *, accounts=None, relay=None):
                              ('Content-Length', str(len(html))), ('Content-Security-Policy', csp),
                              ('Cross-Origin-Opener-Policy', 'same-origin'), *SECURITY])
             return [b'' if method == 'HEAD' else html]
+        mesh = MESH.fullmatch(path)
+        if shares and mesh and method in ('GET', 'HEAD'):
+            preview = shares.published(mesh.group(1))
+            if not preview:
+                return send(404, {'error': 'unavailable'})
+            color, body = preview
+            start('200 OK', [('Content-Type', 'application/octet-stream'),
+                             ('Content-Length', str(len(body))), ('X-Maker-Color', color),
+                             ('Content-Security-Policy', "default-src 'none'; frame-ancestors 'none'"),
+                             *SECURITY])
+            return [b'' if method == 'HEAD' else body]
         auth = env.get('HTTP_AUTHORIZATION', '').encode('latin-1')
         if not (accounts.authenticate(auth) if accounts else compare_digest(sha256(auth).digest(), verifier)):
             return send(401, {'error': '需要登入'},
                         [('WWW-Authenticate', 'Basic realm="Maker Studio", charset="UTF-8"')])
+        share = MANAGE.fullmatch(path)
+        if shares and share:
+            return send(*shares.manage(share.group(1), method, env.get('HTTP_X_MAKER_SHARE'),
+                        env.get('CONTENT_TYPE', ''), env.get('CONTENT_LENGTH') or '',
+                        env.get('HTTP_X_OFFSET', ''), env['wsgi.input']))
         job = re.fullmatch(r'/api/jobs(?:/([a-f0-9]{32}))?',path)
         if job and relay:
             if env.get('HTTP_X_MAKER_COMPUTE') != 'cjscope':
@@ -122,11 +139,13 @@ if __name__ == '__main__':
     # This installation uses the enrollment operator's login for bootstrap and node SSH.
     operator_uid = 1000
     operator = getpwuid(operator_uid).pw_name
-    accounts = Accounts(verifier, Path(os.environ['STATE_DIRECTORY']), bootstrap_user=operator.encode())
+    state = {p.name: p for p in map(Path, os.environ['STATE_DIRECTORY'].split(':'))}
+    accounts = Accounts(verifier, state['maker-studio-login'], bootstrap_user=operator.encode())
+    shares = ShareStore(state['maker-studio-shares'])
     node = os.environ.get('MAKER_NODE')
     relay = Relay(credentials, node, user=operator) if node else None
     accounts.start_enrollment(Path(os.environ['RUNTIME_DIRECTORY'])/'enroll.sock', operator_uid)
-    serve(application(verifier, Path(__file__).with_name('public'), accounts=accounts, relay=relay),
+    serve(application(verifier, Path(__file__).with_name('public'), accounts=accounts, relay=relay, shares=shares),
           host='127.0.0.1', port=18651,
           threads=3, connection_limit=24, channel_timeout=30, max_request_header_size=16384,
           max_request_body_size=65537, expose_tracebacks=False, ident='Maker')

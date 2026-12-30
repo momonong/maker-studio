@@ -1,5 +1,6 @@
 import { bindLanguage, language, t } from './i18n.js'
 import { workspace, bytes, format } from './view.js'
+import { sharePanel } from './share.js'
 import { browserCore } from '/maker_core/client.js'
 
 const $ = id => document.getElementById(id)
@@ -11,6 +12,7 @@ for (const el of document.querySelectorAll('[data-icon]')) {
 }
 let core, viewport, catalog, model, activeFeature, lastSaved, busy = false, timer, revision = 0
 const canChoose = document.documentElement.hasAttribute('data-remote')
+let previewReady = false
 let contract, initial, remote = false, cancelled = false
 const past = [], future = []
 const validate = [{op:'validate'}]
@@ -187,6 +189,7 @@ async function apply(commands, base=model, mode='edit') {
   clearTimeout(timer)
   timer = null
   const token = revision
+  previewReady = false
   busy = true
   buttons()
   const form = document.querySelector('dialog[open] output')
@@ -198,6 +201,7 @@ async function apply(commands, base=model, mode='edit') {
     const old = model
     if (mode === 'open') lastSaved = JSON.stringify(result.model)
     display(result,mode !== 'live')
+    previewReady = true
     if (mode === 'undo') { past.pop(); future.push(old) }
     else if (mode === 'redo') { future.pop(); past.push(old) }
     else if (old && JSON.stringify(old)!==JSON.stringify(model)) {
@@ -263,6 +267,7 @@ $('open').onclick = () => $('file').click()
 $('file').onchange = async e => {
   const file = e.target.files[0]
   if (!file) return
+  previewReady = false
   try {
     if (file.size>60000) throw Error('專案檔太大')
     const data = JSON.parse(await file.text())
@@ -369,8 +374,16 @@ function placeShowcase() {
 narrow.addEventListener('change',placeShowcase)
 placeShowcase()
 
-// Only catalog entries are linkable. Never build a URL from the active model,
-// the signed-in page's query string or a project filename.
+// The dialog can open during a rebuild or with invalid drafts so that users
+// can still manage links. Require the same confirmed preview at both clicks.
+function currentPreview() {
+  if (!previewReady || busy || timer || !model) return null
+  try { return draft().length ? null : model }
+  catch { return null } // Invalid parameter fields leave the last mesh on screen.
+}
+const shares = sharePanel()
+
+// Keep the example catalog independent of the active model and its links.
 function showcaseLink(project) {
   const {id,name,path,description} = project
   if (typeof id !== 'string' || !/^[a-z][a-z0-9-]{0,63}$/.test(id)
@@ -391,6 +404,9 @@ $('showcase').onclick = async () => {
   closePanels()
   const list = $('showcaseProjects')
   list.textContent = t('載入公開範例…')
+  const confirmed = currentPreview()
+  shares.open(confirmed && t(catalog[confirmed.kind].title),
+    () => confirmed && currentPreview() === confirmed ? viewport.preview() : null)
   $('showcaseDialog').showModal()
   try {
     if (!showcases) {

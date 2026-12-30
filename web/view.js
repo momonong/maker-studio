@@ -184,6 +184,10 @@ export function workspace() {
       $('scale').textContent = t(grid.visible ? '10 mm 格線' : '格線已關閉')
     },
     color(hex) { material.color.set(hex); draw() },
+    preview() {
+      const {attributes, index} = part.geometry
+      return {position:attributes.position, index, color:'#'+material.color.getHexString()}
+    },
     load(stl, size, reset) {
       const geometry = toCreasedNormals(new STLLoader().parse(bytes(stl).buffer), Math.PI/5)
       geometry.center()

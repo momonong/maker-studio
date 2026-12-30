@@ -32,3 +32,5 @@ node_modules
 # Local export receipts, regenerated in tests.
 /evidence/**/*.step
 /evidence/**/*.stl
+
+/showcase/model/dist/
