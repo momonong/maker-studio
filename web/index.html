@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maker Studio</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" type="image/svg+xml" href="/icons.svg">
+<script type="importmap">{"imports":{"three":"/three.module.js"}}</script>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header>
+  <button id="menu" class="mobile" data-icon="menu" title="零件與特徵"></button>
+  <strong class="brand" data-icon="mark">Maker Studio</strong>
+  <div class="title"><h1 id="name">零件編輯器</h1><span id="dirty"></span></div>
+  <div class="toolbar">
+    <button id="language" data-icon="globe"><span>EN</span></button>
+    <button id="showcase" data-icon="share" aria-haspopup="dialog" aria-controls="showcaseDialog"><span>展示與分享</span></button>
+    <i></i>
+    <button id="undo" title="復原 (Ctrl Z)" data-icon="undo" disabled></button>
+    <button id="redo" title="重做 (Ctrl Shift Z)" data-icon="redo" disabled></button>
+    <i></i>
+    <button id="open" data-icon="folder" title="開啟專案"><span>開啟</span></button>
+    <input id="file" type="file" hidden accept=".json">
+    <button id="save" data-icon="save" title="儲存專案 (Ctrl S)"><span>儲存</span></button>
+    <button id="export" class="primary" data-icon="export" title="匯出模型" aria-haspopup="true" aria-expanded="false">匯出<svg><use href="#ms-down"/></svg></button>
+    <div id="formats" hidden>
+      <button data-format="step"><b>STEP</b> 精確實體</button>
+      <button data-format="stl"><b>STL</b> 列印網格</button>
+    </div>
+  </div>
+</header>
+<div id="shade" hidden></div>
+<aside id="library">
+  <h2>零件範本</h2><nav id="parts"></nav>
+  <h2>基本實體</h2><nav id="simple"></nav>
+  <section>
+    <h2>建模特徵 <span id="count"></span></h2>
+    <ol id="tree"></ol>
+    <button id="add" class="outlined" data-icon="plus">新增特徵</button>
+  </section>
+  <button id="code" data-icon="code">結構化指令</button>
+</aside>
+<main>
+  <div id="scene">
+    <div id="canvas"></div>
+    <svg id="dims" aria-hidden="true"></svg>
+    <div id="views" class="toolbar">
+      <button id="view" data-icon="box" title="標準視角"><span id="viewLabel">立體視圖</span><svg><use href="#ms-down"/></svg></button>
+      <button id="engine" hidden aria-haspopup="dialog" aria-controls="computeDialog" title="切換運算位置"><span id="engineLabel">本機運算</span><svg aria-hidden="true"><use href="#ms-down"/></svg></button>
+      <div id="angles" hidden>
+        <button data-view="iso">立體視圖</button><button data-view="top">俯視圖</button>
+        <button data-view="front">前視圖</button><button data-view="right">右視圖</button>
+      </div>
+    </div>
+    <svg id="axes" viewBox="-46 -46 92 92" aria-label="座標軸"></svg>
+    <div id="viewtools" class="toolbar">
+      <button id="fit" title="置中縮放 (F)" data-icon="fit"></button>
+      <button id="zoomout" title="縮小" data-icon="minus"></button>
+      <button id="zoomin" title="放大" data-icon="plus"></button><i></i>
+      <button id="grid" title="格線" aria-pressed="true" data-icon="grid"></button>
+      <button id="measure" title="顯示外徑" aria-pressed="true" data-icon="ruler"></button>
+      <button id="wire" title="線框顯示" aria-pressed="false" data-icon="wire"></button>
+    </div>
+    <p id="status" role="status">載入幾何核心…</p>
+    <div id="job" class="row" hidden>
+      <span id="jobProgress" role="status"></span>
+      <button id="cancelJob" type="button" class="outlined">取消運算</button>
+    </div>
+  </div>
+  <aside id="inspector">
+    <div class="row"><h2 data-icon="settings">設計參數</h2><button id="reset" title="重設此零件" data-icon="reset">重設</button></div>
+    <form id="params"></form>
+    <output id="inputError" role="alert"></output>
+    <section>
+      <h3>顯示顏色</h3>
+      <div id="colors"></div>
+    </section>
+    <section id="stats">
+      <div class="row"><h3>實體資訊</h3><span id="valid" data-icon="check">檢查中</span></div>
+      <dl><dt>尺寸 <small>mm</small></dt><dd id="size">—</dd>
+      <dt>體積</dt><dd id="volume">—</dd>
+      <dt>運算位置</dt><dd id="locationLabel">本機瀏覽器</dd>
+      <dt>預覽三角面</dt><dd id="faces">—</dd></dl>
+    </section>
+  </aside>
+  <footer>
+    <span data-icon="mouse" class="desktop">拖曳旋轉　右鍵平移　滾輪縮放</span>
+    <button id="edit" class="mobile" data-icon="settings">設計參數</button>
+    <span id="dimensions"></span><span id="scale">10 mm 格線</span>
+  </footer>
+</main>
+<dialog id="showcaseDialog" aria-labelledby="showcaseTitle" aria-describedby="showcaseNote">
+ <div class="row"><h2 id="showcaseTitle">展示與分享</h2><button class="close" type="button" title="關閉" data-icon="x"></button></div>
+ <p id="showcaseNote">選擇公開範例，在新分頁體驗並分享不同設計。這不會上傳目前的 CAD 專案。</p>
+ <div id="showcaseProjects" aria-live="polite"></div>
+</dialog>
+<dialog id="computeDialog" aria-labelledby="computeTitle" aria-describedby="computeNote">
+ <div class="row"><h2 id="computeTitle">運算位置</h2><button class="close" type="button" title="關閉" data-icon="x"></button></div>
+ <p>本機使用 WebAssembly 在瀏覽器建模，不會傳送模型。</p>
+ <p id="computeNote">若裝置效能有限，可改用 CJScope。選擇後，<strong>目前模型與後續指令會經由 HP 傳送至 CJScope</strong>，直到切回本機或離開此頁。</p>
+ <div class="row">
+   <button id="selectLocal" class="outlined" autofocus>使用本機</button>
+   <button id="selectRemote" class="primary">同意使用 CJScope</button>
+ </div>
+</dialog>
+<dialog id="featureDialog">
+ <form id="feature">
+  <div class="row"><h2>實體特徵</h2><button class="close" type="button" title="關閉" data-icon="x"></button></div>
+  <div class="row"><label>運算<select id="operation"><option value="cut">切除</option><option value="add">合併</option></select></label>
+  <label>形狀<select id="shape"><option value="cylinder">圓柱體</option><option value="box">長方體</option></select></label></div>
+  <h3>底面中心座標（mm）</h3>
+  <div class="row" id="coords"></div>
+  <h3>尺寸（mm）</h3>
+  <div class="row" id="sizes"></div>
+  <p>以原始底板中心為原點，沿 Z 正方向拉伸。</p>
+  <output role="alert"></output>
+  <div class="row"><button id="remove" type="button">移除特徵</button><button class="primary">套用特徵</button></div>
+ </form>
+</dialog>
+<dialog id="commandDialog">
+ <form id="commands">
+  <div class="row"><h2>結構化指令</h2><button class="close" type="button" title="關閉" data-icon="x"></button></div>
+  <p>依序套用到目前零件。可使用 create、set、feature、replace、remove 與 validate。匯出請用工具列或 CLI。</p>
+  <textarea id="script" aria-label="JSON 指令陣列" spellcheck="false"></textarea>
+  <output role="alert"></output><button class="primary">執行指令</button>
+ </form>
+</dialog>
+</body></html>

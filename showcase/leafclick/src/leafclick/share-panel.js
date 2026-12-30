@@ -1,3 +1,4 @@
+import {t} from './locale.js'
 import QRCode from 'qrcode-generator'
 import {encode} from './design.js'
 import {shareURL} from './share.js'
@@ -18,24 +19,24 @@ export function qrCanvas(canvas,url){
 export async function sharePanel({design,scene,open,modal,icon,portable}){
   const code=encode(design),url=shareURL(design)
   const native=!!navigator.share
-  open('Show & Share',`
+  open(t('Show & Share'),`
     <div class="previewLine">
-      <div class="projectPreview"><img id="modelShot" alt="Your LeafClick design"><strong>LeafClick</strong></div>
-      <canvas id="shareQR" role="img" aria-label="Scan the QR code to open this design"></canvas>
+      <div class="projectPreview"><img id="modelShot" alt="${t('Your LeafClick design')}"><strong>LeafClick</strong></div>
+      <canvas id="shareQR" role="img" aria-label="${t('Scan the QR code to open this design')}"></canvas>
     </div>
-    <div class="shareText"><p>Scan the code or share the link.</p>
-    <small>Anyone with the link can try colors and switches without signing in or changing your design.</small></div>
-    <input id="link" readonly aria-label="Design link">
+    <div class="shareText"><p>${t('Scan the code or share the link.')}</p>
+    <small>${t('Anyone with the link can try colors and switches without signing in or changing your design.')}</small></div>
+    <input id="link" readonly aria-label="${t('Design link')}">
     <div class="shareActions">
-      <button class="strong" id="copy">${icon('Copy',17)}Copy link</button>
-      ${native?'<button id="nativeShare" class="strong">'+icon('Share2',17)+'Share</button>':''}
+      <button class="strong" id="copy">${icon('Copy',17)}${t('Copy link')}</button>
+      ${native?'<button id="nativeShare" class="strong">'+icon('Share2',17) +t('Share')+'</button>':''}
     </div>
     <div class="moreActions">
-      <a id="visit" target="_blank" rel="noopener noreferrer">${icon('Box',17)}View design</a>
-      <a id="download" download="LeafClick-${code}.png" hidden>${icon('Download',17)}Download card</a>
+      <a id="visit" target="_blank" rel="noopener noreferrer">${icon('Box',17)}${t('View design')}</a>
+      <a id="download" download="LeafClick-${code}.png" hidden>${icon('Download',17)}${t('Download card')}</a>
     </div>
     <small id="result" role="status" hidden></small>
-    ${portable?'<a id="portable" download="LeafClick-'+code+'.html">Save interactive page</a>':''}
+    ${portable?'<a id="portable" download="LeafClick-'+code+'.html">'+t('Save interactive page')+'</a>':''}
   `)
   const get=id=>modal.querySelector('#'+id)
   const link=get('link'),download=get('download'),result=get('result')
@@ -44,12 +45,12 @@ export async function sharePanel({design,scene,open,modal,icon,portable}){
   get('visit').href=url
   get('copy').onclick=async e=>{
     const b=e.currentTarget
-    try{await navigator.clipboard.writeText(url);b.innerHTML=icon('Check',16)+'Link copied'}
-    catch{link.focus();link.select();message('Link selected. Use your browser’s Copy command.')}
+    try{await navigator.clipboard.writeText(url);b.innerHTML=icon('Check',16)+t('Link copied')}
+    catch{link.focus();link.select();message(t('Link selected. Use your browser’s Copy command.'))}
   }
   if(native)get('nativeShare').onclick=async()=>{
-    try{await navigator.share({title:'LeafClick · Maker Studio',text:'Try my LeafClick page turner design!',url})}
-    catch(e){if(e.name!=='AbortError')message('Couldn’t open the share menu. Try copying the link.')}
+    try{await navigator.share({title:'LeafClick · Maker Studio',text:t('Try my LeafClick page turner design!'),url})}
+    catch(e){if(e.name!=='AbortError')message(t('Couldn’t open the share menu. Try copying the link.'))}
   }
   if(portable){
     const file=portable.replace('<html ', '<html data-initial="'+code+'" ')
@@ -63,5 +64,5 @@ export async function sharePanel({design,scene,open,modal,icon,portable}){
   try{
     download.href=await createCard(image,design)
     download.hidden=false
-  }catch{message('This browser can’t export the card. You can still copy the link.')}
+  }catch{message(t('This browser can’t export the card. You can still copy the link.'))}
 }

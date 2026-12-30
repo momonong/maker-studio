@@ -1,0 +1,22 @@
+{
+  "steps": [
+    "WASM loaded in worker, network offline",
+    "desktop • enclosure",
+    "orbit, pan, wheel zoom, fit, preset",
+    "resize, save, undo, redo, new part, reopen",
+    "invalid input rejected, recovery, boolean cut and removal",
+    "JSON commands, STEP and STL downloads",
+    "five editable designs",
+    "responsive layout 768",
+    "responsive layout 390"
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "151.0.7922.34",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "step": 598168,
+  "stl": 572884,
+  "methods": [
+    "GET"
+  ]
+}

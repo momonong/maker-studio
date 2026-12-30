@@ -1,0 +1,226 @@
+{
+  "enclosure": {
+    "title": "控制器外殼",
+    "fields": {
+      "width": {
+        "label": "外寬",
+        "default": 108,
+        "min": 72,
+        "max": 220,
+        "unit": "mm"
+      },
+      "depth": {
+        "label": "深度",
+        "default": 72,
+        "min": 52,
+        "max": 160,
+        "unit": "mm"
+      },
+      "height": {
+        "label": "高度",
+        "default": 32,
+        "min": 23,
+        "max": 90,
+        "unit": "mm"
+      },
+      "wall": {
+        "label": "壁厚",
+        "default": 2.4,
+        "min": 1.2,
+        "max": 4,
+        "unit": "mm"
+      },
+      "radius": {
+        "label": "外圓角",
+        "default": 8,
+        "min": 3,
+        "max": 12,
+        "unit": "mm"
+      },
+      "hole": {
+        "label": "螺絲孔徑",
+        "default": 3.2,
+        "min": 1.6,
+        "max": 5,
+        "unit": "mm"
+      },
+      "port": {
+        "label": "接頭開口寬",
+        "default": 22,
+        "min": 10,
+        "max": 60,
+        "unit": "mm"
+      },
+      "vents": {
+        "label": "散熱槽數",
+        "default": 7,
+        "min": 0,
+        "max": 11,
+        "unit": "個"
+      }
+    },
+    "features": [
+      "圓角盒殼",
+      "螺絲柱 × 4",
+      "接頭與指示燈",
+      "側面散熱槽"
+    ]
+  },
+  "phone": {
+    "title": "手機支架",
+    "fields": {
+      "width": {
+        "label": "支架寬",
+        "default": 78,
+        "min": 56,
+        "max": 150,
+        "unit": "mm"
+      },
+      "length": {
+        "label": "背板長",
+        "default": 92,
+        "min": 56,
+        "max": 125,
+        "unit": "mm"
+      },
+      "angle": {
+        "label": "後傾角",
+        "default": 18,
+        "min": 8,
+        "max": 32,
+        "unit": "°"
+      },
+      "gap": {
+        "label": "手機槽寬",
+        "default": 15,
+        "min": 9,
+        "max": 24,
+        "unit": "mm"
+      },
+      "cable": {
+        "label": "充電線槽寬",
+        "default": 18,
+        "min": 10,
+        "max": 32,
+        "unit": "mm"
+      }
+    },
+    "features": [
+      "圓角底板",
+      "傾斜背板",
+      "前擋片",
+      "充電線槽"
+    ]
+  },
+  "watch": {
+    "title": "手錶充電座",
+    "fields": {
+      "width": {
+        "label": "底座寬",
+        "default": 64,
+        "min": 52,
+        "max": 100,
+        "unit": "mm"
+      },
+      "angle": {
+        "label": "後傾角",
+        "default": 24,
+        "min": 5,
+        "max": 35,
+        "unit": "°"
+      },
+      "diameter": {
+        "label": "充電盤直徑",
+        "default": 30,
+        "min": 22,
+        "max": 42,
+        "unit": "mm"
+      },
+      "clearance": {
+        "label": "單邊間隙",
+        "default": 0.3,
+        "min": 0.1,
+        "max": 1,
+        "unit": "mm"
+      },
+      "recess": {
+        "label": "嵌入深度",
+        "default": 4,
+        "min": 2,
+        "max": 6,
+        "unit": "mm"
+      }
+    },
+    "features": [
+      "底座",
+      "斜面支撐",
+      "充電盤沉孔",
+      "背面穿線孔"
+    ]
+  },
+  "box": {
+    "title": "長方體",
+    "fields": {
+      "width": {
+        "label": "寬度",
+        "default": 80,
+        "min": 2,
+        "max": 300,
+        "unit": "mm"
+      },
+      "depth": {
+        "label": "深度",
+        "default": 50,
+        "min": 2,
+        "max": 300,
+        "unit": "mm"
+      },
+      "height": {
+        "label": "高度",
+        "default": 20,
+        "min": 2,
+        "max": 300,
+        "unit": "mm"
+      },
+      "radius": {
+        "label": "圓角半徑",
+        "default": 0,
+        "min": 0,
+        "max": 80,
+        "unit": "mm"
+      }
+    },
+    "features": [
+      "矩形拉伸"
+    ]
+  },
+  "cylinder": {
+    "title": "圓柱體",
+    "fields": {
+      "diameter": {
+        "label": "外徑",
+        "default": 48,
+        "min": 2,
+        "max": 300,
+        "unit": "mm"
+      },
+      "height": {
+        "label": "高度",
+        "default": 35,
+        "min": 2,
+        "max": 300,
+        "unit": "mm"
+      },
+      "bore": {
+        "label": "中心孔徑",
+        "default": 0,
+        "min": 0,
+        "max": 290,
+        "unit": "mm"
+      }
+    },
+    "features": [
+      "圓形拉伸"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+.venv
+__pycache__/
+*.pyc
+node_modules
+.taste-skill/
+.local/
+
+# Local CAD Intelligence datasets, checkpoints and release archives
+/data/cad-v1/
+
+# Internal research tooling and reports stay with the local datasets.
+/intelligence/
+/docs/intelligence/
+
+# Operator-specific installation, live checks and private site records.
+/deploy/*
+!/deploy/sources.py
+!/deploy/web_release.py
+/setup-account.sh
+/tests/hp-browser.mjs
+/tests/hp-home.mjs
+/tests/hp_readback.py
+/tests/remote-browser.mjs
+/docs/hosting.md
+/docs/hp-deployment.md
+/evidence/remote/operations.json
+.env
+.env.*
+*.key
+*.pem
+
+# Local export receipts, regenerated in tests.
+/evidence/**/*.step
+/evidence/**/*.stl

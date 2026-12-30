@@ -1,0 +1,45 @@
+{
+  "live": false,
+  "errors": [],
+  "files": {
+    "part.maker.json": 229,
+    "part.step": 567162,
+    "part.stl": 572884
+  },
+  "requests": {
+    "POST": 6,
+    "GET": 9,
+    "DELETE": 1
+  },
+  "workers": 2,
+  "wasm": 2,
+  "outside": [],
+  "browser": "151.0.7922.34",
+  "remoteFirstNoWasm": true,
+  "readback": {
+    "step": {
+      "volume": 47849.79380084274,
+      "size": [
+        120.0,
+        72.0,
+        32.0
+      ],
+      "valid": true,
+      "delta_mm": 0.0,
+      "rel_error": 1.4432899320127035e-14
+    },
+    "stl": {
+      "volume": 47845.65579158219,
+      "size": [
+        120.0,
+        72.0,
+        32.0
+      ],
+      "triangles": 11456,
+      "valid": true,
+      "ms": 11.302,
+      "delta_mm": 0.0,
+      "rel_error": 8.647914507387e-05
+    }
+  }
+}

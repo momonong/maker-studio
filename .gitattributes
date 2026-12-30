@@ -1,0 +1,3 @@
+# Preserve CAD exports and their receipt checksums across checkout platforms.
+*.step binary
+*.stl binary

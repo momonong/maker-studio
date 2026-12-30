@@ -1,3 +1,4 @@
+import {language,t,toggleLanguage} from './leafclick/locale.js'
 import p0 from './leafclick/preset-0.png'
 import p1 from './leafclick/preset-1.png'
 import p2 from './leafclick/preset-2.png'
@@ -17,10 +18,10 @@ all('[data-i]').forEach(node=>{
   node.outerHTML=icon(name,({CircleHelp:16,Shuffle:16,RotateCcw:17,Volume2:17,Box:16,Orbit:20})[name]||(node.parentNode.id==='favorite'?22:18))
 })
 const pressed=(b,on)=>b.setAttribute('aria-pressed',String(on))
-const label=(b,t)=>{b.title=t;b.setAttribute('aria-label',t)}
+const label=(b,en)=>{b.title=t(en);b.setAttribute('aria-label',b.title)}
 let toastTimer
-function toast(t){
- const a=$('#toast');a.hidden=false;a.textContent=t
+function toast(en){
+ const a=$('#toast');a.hidden=false;a.textContent=t(en)
  clearTimeout(toastTimer);toastTimer=setTimeout(()=>a.hidden=true,2100)
 }
 const publicView=document.documentElement.dataset.showcase==='leafclick'
@@ -40,7 +41,7 @@ let d=readHash()||{...defaults},part='body',audio=true,page=6,upTimer,held
 const pages=['Before dawn, I walked along the seawall.','The breakfast shop’s shutter was halfway up.','A white cat sat on a fishing net, waiting for the boats.','The waves drowned out a distant scooter.','The clouds parted. A silver line traced the sea.','The first sunlight fell on the old lighthouse.','I found yesterday’s ticket in my pocket.','Someone had drawn a tiny sailboat on the back.','One by one, the boats slipped back into port.','The cat stretched and hopped off the net.','I tucked the ticket back in my book and headed home.','Tomorrow I’ll start on this page again.']
 function showPage(){
  $('#page').textContent=String(page).padStart(2,'0')
- $('#line').textContent=pages[page-1]
+ $('#line').textContent=t(pages[page-1])
 }
 function turn(key){
  const next=page+(key==='right'?1:-1)
@@ -95,8 +96,11 @@ addEventListener('keydown',e=>{
 })
 $('#sound').onclick=()=>{
  audio=!audio;pressed($('#sound'),audio)
- $('#sound').innerHTML=icon(audio?'Volume2':'VolumeX',17)+'Sound'
+ soundLabel()
  if(audio){warmAudio();demo('right')}
+}
+function soundLabel(){
+ $('#sound').innerHTML=icon(audio?'Volume2':'VolumeX',17)+t('Sound')
 }
 const partNames={body:'Case',left:'Left key',right:'Right key'}
 const swatches=Object.keys(colors).slice(0,8)
@@ -119,7 +123,7 @@ function hexError(invalid){
 }
 function syncHex(){
  hex.value=d[part].toUpperCase()
- hex.setAttribute('aria-label',partNames[part]+' hex color')
+ hex.setAttribute('aria-label',language==='en'?partNames[part]+' hex color':t(partNames[part])+' HEX 色碼')
  hexError(false)
 }
 // Keep unfinished edits in the field, outside the saved and shared design.
@@ -140,7 +144,7 @@ hex.onblur=()=>{
 }
 function palette(){
  const c=d[part],other=!swatches.includes(c)
- $('#colorLabel').textContent=colors[c]||'Custom'
+ $('#colorLabel').textContent=t(colors[c]||'Custom')
  syncHex()
  all('[data-part]').forEach(b=>{pressed(b,b.dataset.part===part);b.style.setProperty('--dot',d[b.dataset.part])})
  all('[data-color]').forEach(b=>{
@@ -163,7 +167,10 @@ function render(){
  document.documentElement.style.setProperty('--body',d.body)
  all('[data-field]').forEach(b=>pressed(b,d[b.dataset.field]===b.dataset.value))
  all('.preset').forEach((b,i)=>pressed(b,Object.entries(presets[i].design).every(([k,v])=>d[k]===v)))
- $('#spec').textContent=d.height==='normal'?'1U MX keycaps':'Matching low-profile caps'
+ specLabel()
+}
+function specLabel(){
+ $('#spec').textContent=t(d.height==='normal'?'1U MX keycaps':'Matching low-profile caps')
 }
 function change(patch,write=true){
  d={...d,...patch};render()
@@ -187,7 +194,7 @@ $('#shuffle').onclick=()=>{
 }
 const modal=$('#modal'),content=$('#content')
 function open(title,body){
- $('#modalTitle').textContent=title;content.innerHTML=body
+ $('#modalTitle').textContent=t(title);content.innerHTML=body
  if(!modal.open)modal.showModal()
 }
 $('#close').onclick=()=>modal.close()
@@ -195,10 +202,10 @@ modal.onclick=e=>{if(e.target===modal)modal.close()}
 const help={
  finish:['Case material','Clear polycarbonate (PC) shows the parts inside. Frosted PC softens their outlines. Solid ABS hides the circuitry.','This preview is approximate. Wall thickness, surface finish and manufacturing all affect how much light passes through.'],
  height:['Switch height','Standard switches fit common blank 1U MX keycaps. Low-profile switches make the device slimmer and need a matching plate, case and keycaps.','Use the preview to compare shapes. Check the stem, keycap and cutout dimensions before buying parts.'],
- switch:['Switch feel',...Object.values(switches).map(v=>v.name+' · '+v.hint),'Select a switch to hear a simulated keypress. Actual feel and volume vary by brand, keycaps and case.']
+ switch:['Switch feel',...Object.values(switches).map(v=>[v.name,v.hint]),'Select a switch to hear a simulated keypress. Actual feel and volume vary by brand, keycaps and case.']
 }
 all('[data-help]').forEach(b=>b.onclick=()=>{
- const [title,...lines]=help[b.dataset.help];open(title,lines.map(t=>'<p>'+t+'</p>').join(''))
+ const [title,...lines]=help[b.dataset.help];open(title,lines.map(line=>'<p>'+(Array.isArray(line)?line.map(t).join(' · '):t(line))+'</p>').join(''))
 })
 function save(next){
  saved=next;updateFav()
@@ -211,10 +218,14 @@ fav.onclick=()=>{
  toast(!ok?'Storage unavailable. Changes last only for this session.':has?'Removed from favorites':'Added to favorites')
 }
 $('#library').onclick=()=>{
- open('Favorites',saved.length?'<small>Favorites are saved in this browser. Select a design to use it.</small>':'<p>Tap the heart next to LeafClick to save a design here.</p>')
+ open('Favorites',saved.length?'<small>'+t('Favorites are saved in this browser. Select a design to use it.')+'</small>':'<p>'+t('Tap the heart next to LeafClick to save a design here.')+'</p>')
  saved.forEach(code=>{
    const item=decode(code),row=document.createElement('div');row.className='saved'
-   row.innerHTML=`<button><img alt="">${summary(item)}</button><button aria-label="Remove from favorites">${icon('Trash2')}</button>`
+   row.innerHTML=`<button><img alt=""></button><button aria-label="${t('Remove from favorites')}">${icon('Trash2')}</button>`
+   row.firstChild.append(language==='en'?summary(item):[
+     t(col(item.body))+'外殼',t(finishes[item.finish]),'左鍵 '+t(col(item.left)),'右鍵 '+t(col(item.right)),
+     t(heights[item.height]),t(switches[item.switch].name)
+   ].join(' · '))
    row.querySelector('img').src=scene.thumbnail(item,185,125)
    row.firstChild.onclick=()=>{change(item);modal.close()}
    row.lastChild.onclick=()=>{save(saved.filter(v=>v!==code));$('#library').click()}
@@ -225,5 +236,38 @@ $('#share').onclick=()=>sharePanel({
  design:{...d},scene,open,modal,icon,
  portable:!account&&!/^https?:$/.test(location.protocol)?original:null
 })
-showPage();render()
+// Bind the shipped labels once, after icons and option buttons are built.
+// Changing text nodes in place preserves every control and the WebGL camera.
+const languageButton=$('#language')
+const labels=[]
+for(const el of all('title, meta[name=description], header *, main *, #close')){
+ if(el===languageButton||el.closest('#viewer,svg'))continue
+ for(const node of el.childNodes){
+   if(node.nodeType!==Node.TEXT_NODE||!node.data.trim())continue
+   const english=node.data
+   labels.push(()=>{node.data=t(english)})
+ }
+ for(const attr of ['aria-label','title','content']){
+   const english=el.getAttribute(attr)
+   if(english)labels.push(()=>el.setAttribute(attr,t(english)))
+ }
+}
+function localize(){
+ document.documentElement.lang=language
+ for(const apply of labels)apply()
+ const english=language==='en'
+ languageButton.lang=english?'zh-Hant':'en'
+ languageButton.textContent=english?'中文':'EN'
+ languageButton.title=english?'切換至繁體中文':'Switch to English'
+ languageButton.setAttribute('aria-label',languageButton.title)
+ const fixed=$('#viewer canvas').hidden
+ $('#gesture').textContent=t(fixed?'Switch views':'Drag to rotate')
+ $('#viewer').setAttribute('aria-label',t(fixed?'Switch views. Tap a key or use the left and right arrow keys to turn pages.':'Drag to rotate. Tap a key or use the left and right arrow keys to turn pages.'))
+ label($('#book'),$('#sample').hidden?'Show sample page':'Hide sample page')
+ label($('#expand'),$('.stage.large')?'Collapse preview':'Expand preview')
+ $('#toast').hidden=true
+ soundLabel();showPage();palette();updateFav();specLabel()
+}
+languageButton.onclick=()=>{toggleLanguage();localize()}
+localize();render()
 all('.preset img').forEach((img,i)=>img.src=[p0,p1,p2,p3][i])

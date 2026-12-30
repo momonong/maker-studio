@@ -1,0 +1,49 @@
+[
+  {
+    "at": "2026-12-29T07:20:10.983Z",
+    "widths": [
+      1440,
+      768,
+      390
+    ],
+    "findings": [
+      {
+        "level": "WARN",
+        "id": "colour-sprawl",
+        "width": 1440,
+        "message": "14% of the first screen is strongly coloured.",
+        "fix": "Keep the screen neutral and spend colour on data and status: the studied screens sit near 3%, and only tinted styles reach 10–15%, as pale tints rather than saturated fills.",
+        "alsoAt": [
+          768
+        ]
+      },
+      {
+        "level": "FAIL",
+        "id": "edge-text",
+        "width": 390,
+        "message": "1 text block(s) sit within 12px of the screen edge: \"108 × 72 × 32 mm\" (11px from the right)",
+        "fix": "Keep text inside the page margin (16–20px). Only display type deliberately bled past the edge may touch it."
+      }
+    ]
+  },
+  {
+    "at": "2026-12-29T07:25:33.664Z",
+    "widths": [
+      1440,
+      768,
+      390
+    ],
+    "findings": [
+      {
+        "level": "WARN",
+        "id": "colour-sprawl",
+        "width": 1440,
+        "message": "14% of the first screen is strongly coloured.",
+        "fix": "Keep the screen neutral and spend colour on data and status: the studied screens sit near 3%, and only tinted styles reach 10–15%, as pale tints rather than saturated fills.",
+        "alsoAt": [
+          768
+        ]
+      }
+    ]
+  }
+]

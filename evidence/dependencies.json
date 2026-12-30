@@ -1,0 +1,667 @@
+[
+  {
+    "package": "anytree",
+    "version": "2.13.0",
+    "license": "Apache-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/anytree/2.13.0/",
+    "files": [
+      "anytree-2.13.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "asttokens",
+    "version": "3.0.2",
+    "license": "Apache 2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/asttokens/3.0.2/",
+    "files": [
+      "asttokens-3.0.2.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "bd_materials",
+    "version": "0.2.6",
+    "license": "Apache-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/bd_materials/0.2.6/",
+    "files": [
+      "bd_materials-0.2.6.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "build123d",
+    "version": "0.15.0",
+    "license": "Apache-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/build123d/0.15.0/",
+    "files": [
+      "build123d-0.15.0.dist-info/licenses/LICENSE",
+      "build123d-0.15.0.dist-info/licenses/NOTICE"
+    ]
+  },
+  {
+    "package": "certifi",
+    "version": "2026.11.20",
+    "license": "MPL-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/certifi/2026.11.20/",
+    "files": [
+      "certifi-2026.11.20.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "charset-normalizer",
+    "version": "3.5.3",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/charset-normalizer/3.5.3/",
+    "files": [
+      "charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "dataclasses-json",
+    "version": "0.6.7",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/dataclasses-json/0.6.7/",
+    "files": [
+      "dataclasses_json-0.6.7.dist-info/LICENSE"
+    ]
+  },
+  {
+    "package": "Deprecated",
+    "version": "3.0.1",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/Deprecated/3.0.1/",
+    "files": [
+      "deprecated-3.0.1.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "package": "executing",
+    "version": "2.3.0",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/executing/2.3.0/",
+    "files": [
+      "executing-2.3.0.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "ezdxf",
+    "version": "1.4.5",
+    "license": "MIT License",
+    "group": "runtime",
+    "url": "https://pypi.org/project/ezdxf/1.4.5/",
+    "files": [
+      "ezdxf-1.4.5.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "fonttools",
+    "version": "4.69.1",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/fonttools/4.69.1/",
+    "files": [
+      "fonttools-4.69.1.dist-info/licenses/LICENSE",
+      "fonttools-4.69.1.dist-info/licenses/LICENSE.external"
+    ]
+  },
+  {
+    "package": "idna",
+    "version": "3.22",
+    "license": "BSD-3-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/idna/3.22/",
+    "files": [
+      "idna-3.22.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "package": "ipython",
+    "version": "9.19.1",
+    "license": "BSD-3-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/ipython/9.19.1/",
+    "files": [
+      "ipython-9.19.1.dist-info/licenses/COPYING.rst",
+      "ipython-9.19.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "ipython_pygments_lexers",
+    "version": "1.2.0",
+    "license": "BSD-3-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/ipython_pygments_lexers/1.2.0/",
+    "files": [
+      "ipython_pygments_lexers-1.2.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "jedi",
+    "version": "0.20.2",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/jedi/0.20.2/",
+    "files": [
+      "jedi-0.20.2.dist-info/licenses/AUTHORS.txt",
+      "jedi-0.20.2.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "lib3mf",
+    "version": "2.5.0",
+    "license": "BSD-2-Clause (upstream LICENSE)",
+    "group": "runtime",
+    "url": "https://pypi.org/project/lib3mf/2.5.0/",
+    "files": [
+      "lib3mf-2.5.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "manifold3d",
+    "version": "4.0.0",
+    "license": "Apache-2.0",
+    "group": "bench",
+    "url": "https://pypi.org/project/manifold3d/4.0.0/",
+    "files": [
+      "manifold3d-4.0.0.dist-info/licenses/AUTHORS",
+      "manifold3d-4.0.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "marshmallow",
+    "version": "3.26.2",
+    "license": "MIT License",
+    "group": "runtime",
+    "url": "https://pypi.org/project/marshmallow/3.26.2/",
+    "files": [
+      "marshmallow-3.26.2.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "matplotlib-inline",
+    "version": "0.2.2",
+    "license": "BSD-3-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/matplotlib-inline/0.2.2/",
+    "files": [
+      "matplotlib_inline-0.2.2.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "mypy_extensions",
+    "version": "1.2.0",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/mypy_extensions/1.2.0/",
+    "files": [
+      "mypy_extensions-1.2.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "nanocct",
+    "version": "8.0.2.2",
+    "license": "Apache-2.0 AND LGPL-2.1-only WITH OCCT-exception-1.0 AND Unicode-3.0 AND dtoa AND LicenseRef-FlexLexer AND MIT AND LicenseRef-Khronos-khrplatform AND Bitstream-Vera AND FTL AND FreeImage AND Zlib AND libpng-2.0 AND libpng-1.6.35 AND LicenseRef-IJG-libjpeg-10 AND libtiff AND BSD-2-Clause AND BSD-3-Clause AND HPND-sell-variant AND LicenseRef-libpng-1.6.34 AND bzip2-1.0.6 AND LicenseRef-libuuid",
+    "group": "runtime",
+    "url": "https://pypi.org/project/nanocct/8.0.2.2/",
+    "files": [
+      "nanocct-8.0.2.2.dist-info/licenses/LICENSE",
+      "nanocct-8.0.2.2.dist-info/licenses/NOTICE",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/FreeImage-FIPL.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/FreeType-FTL.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/Imath-Half-BSD-3-Clause.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/Microsoft-VC-Runtime.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-DejaVu-Bitstream-Vera.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-FlexLexer.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-Halton-MIT.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-Khronos-glext-MIT.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-Khronos-khrplatform.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-LGPL-2.1.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-LGPL-exception.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-Unicode-3.0.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-delabella-MIT.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OCCT-dtoa.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/OpenJPEG-BSD-2-Clause.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/README.md",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/RapidJSON.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/bzip2.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/fontconfig.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/libjpeg-IJG.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/libpng-1.6.34.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/libpng.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/libtiff.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/libuuid.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/nanobind-BSD-3-Clause.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/robin_map-MIT.txt",
+      "nanocct-8.0.2.2.dist-info/licenses/licenses/zlib.txt"
+    ]
+  },
+  {
+    "package": "numpy",
+    "version": "2.4.4",
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/numpy/2.4.4/",
+    "files": [
+      "numpy-2.4.4.dist-info/licenses/LICENSE.txt",
+      "numpy-2.4.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "numpy-2.4.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "numpy-2.4.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "numpy-2.4.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "numpy-2.4.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "numpy-2.4.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "numpy-2.4.4.dist-info/licenses/numpy/ma/LICENSE",
+      "numpy-2.4.4.dist-info/licenses/numpy/random/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "numpy-2.4.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md"
+    ]
+  },
+  {
+    "package": "ocp_gordon",
+    "version": "0.4.0",
+    "license": "Apache-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/ocp_gordon/0.4.0/",
+    "files": [
+      "ocp_gordon-0.4.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "ocpsvg",
+    "version": "0.8.0",
+    "license": "Apache-2.0 (wheel LICENSE)",
+    "group": "runtime",
+    "url": "https://pypi.org/project/ocpsvg/0.8.0/",
+    "files": [
+      "ocpsvg-0.8.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "packaging",
+    "version": "26.4",
+    "license": "Apache-2.0 OR BSD-2-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/packaging/26.4/",
+    "files": [
+      "packaging-26.4.dist-info/licenses/LICENSE",
+      "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+      "packaging-26.4.dist-info/licenses/LICENSE.BSD"
+    ]
+  },
+  {
+    "package": "parso",
+    "version": "0.8.8",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/parso/0.8.8/",
+    "files": [
+      "parso-0.8.8.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "pexpect",
+    "version": "4.9.0",
+    "license": "ISC license",
+    "group": "runtime",
+    "url": "https://pypi.org/project/pexpect/4.9.0/",
+    "files": [
+      "pexpect-4.9.0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "package": "pillow",
+    "version": "13.0.0",
+    "license": "MIT-CMU",
+    "group": "runtime",
+    "url": "https://pypi.org/project/pillow/13.0.0/",
+    "files": [
+      "pillow-13.0.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "platformdirs",
+    "version": "4.16.0",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/platformdirs/4.16.0/",
+    "files": [
+      "platformdirs-4.16.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "prompt_toolkit",
+    "version": "3.0.53",
+    "license": "BSD License",
+    "group": "runtime",
+    "url": "https://pypi.org/project/prompt_toolkit/3.0.53/",
+    "files": [
+      "prompt_toolkit-3.0.53.dist-info/licenses/AUTHORS.rst",
+      "prompt_toolkit-3.0.53.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "psutil",
+    "version": "7.2.2",
+    "license": "BSD-3-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/psutil/7.2.2/",
+    "files": [
+      "psutil-7.2.2.dist-info/LICENSE"
+    ]
+  },
+  {
+    "package": "ptyprocess",
+    "version": "0.7.0",
+    "license": "ISC (wheel LICENSE)",
+    "group": "runtime",
+    "url": "https://pypi.org/project/ptyprocess/0.7.0/",
+    "files": [
+      "ptyprocess-0.7.0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "package": "pure_eval",
+    "version": "0.2.4",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/pure_eval/0.2.4/",
+    "files": [
+      "pure_eval-0.2.4.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "pygltflib",
+    "version": "1.16.5",
+    "license": "MIT License",
+    "group": "runtime",
+    "url": "https://pypi.org/project/pygltflib/1.16.5/",
+    "files": [
+      "pygltflib-1.16.5.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "Pygments",
+    "version": "2.21.1",
+    "license": "BSD-2-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/Pygments/2.21.1/",
+    "files": [
+      "pygments-2.21.1.dist-info/licenses/AUTHORS",
+      "pygments-2.21.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "pyparsing",
+    "version": "3.3.4",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/pyparsing/3.3.4/",
+    "files": [
+      "pyparsing-3.3.4.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "requests",
+    "version": "2.34.2",
+    "license": "Apache-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/requests/2.34.2/",
+    "files": [
+      "requests-2.34.2.dist-info/licenses/LICENSE",
+      "requests-2.34.2.dist-info/licenses/NOTICE"
+    ]
+  },
+  {
+    "package": "scipy",
+    "version": "1.18.1",
+    "license": "BSD-3-Clause and bundled components",
+    "group": "runtime",
+    "url": "https://pypi.org/project/scipy/1.18.1/",
+    "files": [
+      "scipy-1.18.1.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "stack-data",
+    "version": "0.6.3",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/stack-data/0.6.3/",
+    "files": [
+      "stack_data-0.6.3.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "svgelements",
+    "version": "1.9.6",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/svgelements/1.9.6/",
+    "files": [
+      "svgelements-1.9.6.dist-info/LICENSE"
+    ]
+  },
+  {
+    "package": "svgpathtools",
+    "version": "1.8.0",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/svgpathtools/1.8.0/",
+    "files": [
+      "svgpathtools-1.8.0.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "svgwrite",
+    "version": "1.4.3",
+    "license": "MIT License",
+    "group": "runtime",
+    "url": "https://pypi.org/project/svgwrite/1.4.3/",
+    "files": [
+      "svgwrite-1.4.3.dist-info/LICENSE.TXT"
+    ]
+  },
+  {
+    "package": "threejs-materials",
+    "version": "1.2.5",
+    "license": "Apache-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/threejs-materials/1.2.5/",
+    "files": [
+      "threejs_materials-1.2.5.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "traitlets",
+    "version": "5.16.1",
+    "license": "BSD-3-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/traitlets/5.16.1/",
+    "files": [
+      "traitlets-5.16.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "trianglesolver",
+    "version": "1.2",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/trianglesolver/1.2/",
+    "files": [
+      "trianglesolver-1.2.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "trimesh",
+    "version": "5.2.6",
+    "license": "MIT",
+    "group": "bench",
+    "url": "https://pypi.org/project/trimesh/5.2.6/",
+    "files": [
+      "trimesh-5.2.6.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "package": "typing-inspect",
+    "version": "0.9.0",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/typing-inspect/0.9.0/",
+    "files": [
+      "typing_inspect-0.9.0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "package": "typing_extensions",
+    "version": "4.16.0",
+    "license": "PSF-2.0",
+    "group": "runtime",
+    "url": "https://pypi.org/project/typing_extensions/4.16.0/",
+    "files": [
+      "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "urllib3",
+    "version": "2.8.1",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://pypi.org/project/urllib3/2.8.1/",
+    "files": [
+      "urllib3-2.8.1.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "wcwidth",
+    "version": "0.9.6",
+    "license": "MIT License",
+    "group": "runtime",
+    "url": "https://pypi.org/project/wcwidth/0.9.6/",
+    "files": [
+      "wcwidth-0.9.6.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "webcolors",
+    "version": "24.8.0",
+    "license": "BSD-3-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/webcolors/24.8.0/",
+    "files": [
+      "webcolors-24.8.0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "package": "wrapt",
+    "version": "2.5.2",
+    "license": "BSD-2-Clause",
+    "group": "runtime",
+    "url": "https://pypi.org/project/wrapt/2.5.2/",
+    "files": [
+      "wrapt-2.5.2.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "@fontsource/ibm-plex-mono",
+    "version": "6.0.1",
+    "license": "OFL-1.1",
+    "group": "runtime",
+    "url": "https://www.npmjs.com/package/@fontsource/ibm-plex-mono/v/6.0.1",
+    "files": [
+      "node_modules/@fontsource/ibm-plex-mono/LICENSE"
+    ]
+  },
+  {
+    "package": "@fontsource/ibm-plex-sans",
+    "version": "6.0.1",
+    "license": "OFL-1.1",
+    "group": "runtime",
+    "url": "https://www.npmjs.com/package/@fontsource/ibm-plex-sans/v/6.0.1",
+    "files": [
+      "node_modules/@fontsource/ibm-plex-sans/LICENSE"
+    ]
+  },
+  {
+    "package": "@types/opentype.js",
+    "version": "1.3.10",
+    "license": "MIT",
+    "group": "tool",
+    "url": "https://www.npmjs.com/package/@types/opentype.js/v/1.3.10",
+    "files": [
+      "node_modules/@types/opentype.js/LICENSE"
+    ]
+  },
+  {
+    "package": "flatbush",
+    "version": "4.10.0",
+    "license": "ISC",
+    "group": "tool",
+    "url": "https://www.npmjs.com/package/flatbush/v/4.10.0",
+    "files": [
+      "node_modules/flatbush/LICENSE"
+    ]
+  },
+  {
+    "package": "opentype.js",
+    "version": "2.0.0",
+    "license": "MIT",
+    "group": "tool",
+    "url": "https://www.npmjs.com/package/opentype.js/v/2.0.0",
+    "files": [
+      "node_modules/opentype.js/LICENSE"
+    ]
+  },
+  {
+    "package": "playwright-core",
+    "version": "1.66.1",
+    "license": "Apache-2.0",
+    "group": "tool",
+    "url": "https://www.npmjs.com/package/playwright-core/v/1.66.1",
+    "files": [
+      "node_modules/playwright-core/LICENSE",
+      "node_modules/playwright-core/NOTICE"
+    ]
+  },
+  {
+    "package": "replicad",
+    "version": "1.2.2",
+    "license": "MIT",
+    "group": "tool",
+    "url": "https://www.npmjs.com/package/replicad/v/1.2.2",
+    "files": [
+      "node_modules/replicad/LICENSE"
+    ]
+  },
+  {
+    "package": "replicad-opencascadejs",
+    "version": "1.2.1",
+    "license": "LGPL-2.1-only",
+    "group": "tool",
+    "url": "https://www.npmjs.com/package/replicad-opencascadejs/v/1.2.1",
+    "files": [
+      "node_modules/replicad-opencascadejs/LICENSE"
+    ]
+  },
+  {
+    "package": "three",
+    "version": "0.188.0",
+    "license": "MIT",
+    "group": "runtime",
+    "url": "https://www.npmjs.com/package/three/v/0.188.0",
+    "files": [
+      "node_modules/three/LICENSE"
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+import {t} from './locale.js'
 import {device} from './device.js'
 import {drawBackup} from './backup.js'
 
@@ -6,10 +7,16 @@ export function preview(viewer,onTap,onView,onDown,onUp){
   let engine,view='angle',state,press,gesture
   function fallback(){
     engine=null;canvas.hidden=true;svg.removeAttribute('hidden')
-    document.querySelector('#gesture').textContent='Switch views'
+    document.querySelector('#gesture').textContent=t('Switch views')
+    viewer.setAttribute('aria-label',t('Switch views. Tap a key or use the left and right arrow keys to turn pages.'))
     if(state)drawBackup(svg,state,view,press)
   }
-  try{engine=device(canvas)}catch{fallback()}
+  // On devices without WebGL 2, use the three fixed views before starting Three.js.
+  try {
+    const gl=canvas.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true})
+    if(gl)engine=device(canvas)
+    else fallback()
+  } catch { fallback() }
   canvas.addEventListener('webglcontextlost',fallback)
   const hit=e=>engine?engine.hit(e.clientX,e.clientY):e.target.closest('[data-key]')?.dataset.key
   viewer.onpointerdown=e=>{

@@ -1,0 +1,106 @@
+{
+  "native": {
+    "disconnect": {
+      "error": "ValueError('\u7d50\u679c\u542b\u591a\u500b\u5be6\u9ad4\u6216\u6e38\u96e2\u5e7e\u4f55\uff0c\u8acb\u6aa2\u67e5\u4ea4\u96c6')",
+      "accepted": false
+    },
+    "empty": {
+      "error": "ValueError('\u7a7a\u7684\u5e7e\u4f55\u96c6\u5408')",
+      "accepted": false
+    }
+  },
+  "builder": {
+    "disconnect": {
+      "error": "ValueError('\u7d50\u679c\u542b\u591a\u500b\u5be6\u9ad4\u6216\u6e38\u96e2\u5e7e\u4f55\uff0c\u8acb\u6aa2\u67e5\u4ea4\u96c6')",
+      "accepted": false
+    },
+    "empty": {
+      "error": "ValueError('\u7a7a\u7684\u5e7e\u4f55\u96c6\u5408')",
+      "accepted": false
+    }
+  },
+  "wasm": {
+    "disconnect": {
+      "raw": {
+        "valid": true,
+        "volume": 1999.999999999999,
+        "size": [
+          40,
+          10,
+          10
+        ]
+      },
+      "build_ms": 64.078,
+      "stl_ms": 16.78,
+      "step_ms": 63.835,
+      "step": {
+        "valid": true,
+        "volume": 1999.999999999999,
+        "size": [
+          40,
+          10,
+          10
+        ]
+      },
+      "read_ms": 177.428,
+      "stl": {
+        "volume": 2000.0,
+        "size": [
+          40.0,
+          10.0,
+          10.0
+        ],
+        "triangles": 24,
+        "valid": false,
+        "ms": 1.635
+      },
+      "accepted": false
+    },
+    "empty": {
+      "error": "[object WebAssembly.Exception]",
+      "accepted": false
+    }
+  },
+  "mesh": {
+    "disconnect": {
+      "raw": {
+        "volume": 1999.9999999999998,
+        "size": [
+          40.0,
+          10.0,
+          10.0
+        ],
+        "valid": false
+      },
+      "build_ms": 0.598,
+      "stl_ms": 0.336,
+      "stl": {
+        "volume": 2000.0,
+        "size": [
+          40.0,
+          10.0,
+          10.0
+        ],
+        "triangles": 24,
+        "valid": false,
+        "ms": 1.17
+      },
+      "accepted": false
+    },
+    "empty": {
+      "raw": {
+        "volume": 0.0,
+        "size": [
+          "-Infinity",
+          "-Infinity",
+          "-Infinity"
+        ],
+        "valid": false
+      },
+      "build_ms": 0.049,
+      "stl_ms": 0.089,
+      "stl_error": "AttributeError(\"'NoneType' object has no attribute 'tolist'\")",
+      "accepted": false
+    }
+  }
+}

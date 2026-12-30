@@ -177,3 +177,21 @@ main{margin-top:6px;gap:15px}.workspace{height:clamp(257px,36svh,340px)}
 #modal:has(#shareQR){width:min(445px,94%);max-height:92dvh}
 @media(max-width:480px){#modal:has(#shareQR) .modalInner{padding:20px}#modal:has(#shareQR) #content{gap:12px}#share{font-size:.86rem;gap:5px;padding:0 10px}}
 @media(max-width:365px){.logo{letter-spacing:-.8px}#share{font-size:.8125rem}.shareActions .strong{padding:0 8px}.bar nav{gap:8px}}
+
+#language{height:38px;min-width:32px;color:var(--muted);font-size:.855rem}
+#language:hover{color:var(--accent)}
+@media(max-width:550px){
+  .bar nav{gap:10px}#language{font-size:.81rem}
+  #library{position:relative;min-width:30px}
+  #count{position:absolute;right:-5px;top:0;font-size:.65rem;padding:0 4px}
+}
+@media(max-width:420px){
+  .bar nav{gap:6px}#share{font-size:.8125rem;padding:0 9px}
+}
+@media(max-width:380px){
+  .bar nav{gap:4px}#share{padding:0 7px}
+}
+@media(max-width:350px){
+  .logo{gap:3px;font-size:.91rem}
+  #share{font-size:.78rem}
+}

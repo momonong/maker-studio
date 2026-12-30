@@ -1,0 +1,15 @@
+test_agent_receipt (tests.test_studio.ProductTests.test_agent_receipt) ... ok
+test_boolean_edit_and_remove (tests.test_studio.ProductTests.test_boolean_edit_and_remove) ... ok
+test_designs_roundtrip (tests.test_studio.ProductTests.test_designs_roundtrip) ... ok
+test_disconnected_or_ineffective_feature (tests.test_studio.ProductTests.test_disconnected_or_ineffective_feature) ... ok
+test_enclosure_boss_port_and_vents (tests.test_studio.ProductTests.test_enclosure_boss_port_and_vents) ... ok
+test_fixture_limits (tests.test_studio.ProductTests.test_fixture_limits) ... ok
+test_invalid_documents_and_commands (tests.test_studio.ProductTests.test_invalid_documents_and_commands) ... ok
+test_phone_gap_at_plate (tests.test_studio.ProductTests.test_phone_gap_at_plate) ... ok
+test_stray_geometry (tests.test_studio.ProductTests.test_stray_geometry) ... ok
+test_watch_seat_and_cable (tests.test_studio.ProductTests.test_watch_seat_and_cable) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.425s
+
+OK

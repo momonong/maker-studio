@@ -1,0 +1,19 @@
+[project]
+name = "maker-studio"
+version = "0.2.0"
+description = "Local parametric solid modeling for fabrication"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "build123d==0.15.0",
+  "nanocct==8.0.2.2",
+  "numpy==2.4.4",
+]
+
+[dependency-groups]
+bench = [
+  "manifold3d==4.0.0",
+  "trimesh==5.2.6",
+]
+host = [
+    "waitress>=3.0.2",
+]
